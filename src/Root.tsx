@@ -51,6 +51,23 @@ import { Scene2CleanInstall as Ep3Scene2CleanInstall } from "./videos/05-ep3-ins
 import { Scene3DriversTuning as Ep3Scene3DriversTuning } from "./videos/05-ep3-instalasi-sistem/Scene3DriversTuning";
 import { Scene4CustomApps as Ep3Scene4CustomApps } from "./videos/05-ep3-instalasi-sistem/Scene4CustomApps";
 import { Scene5ClosingCTA as Ep3Scene5ClosingCTA } from "./videos/05-ep3-instalasi-sistem/Scene5ClosingCTA";
+import {
+  SCENE1_DURATION_FRAMES as SERVIS_LAPTOP_SCENE1_DURATION,
+  SCENE2_DURATION_FRAMES as SERVIS_LAPTOP_SCENE2_DURATION,
+  SCENE3_DURATION_FRAMES as SERVIS_LAPTOP_SCENE3_DURATION,
+  SCENE4_DURATION_FRAMES as SERVIS_LAPTOP_SCENE4_DURATION,
+  SCENE5_DURATION_FRAMES as SERVIS_LAPTOP_SCENE5_DURATION,
+  SERVIS_LAPTOP_FPS,
+  SERVIS_LAPTOP_HEIGHT,
+  SERVIS_LAPTOP_TOTAL_DURATION,
+  SERVIS_LAPTOP_WIDTH,
+} from "./videos/06-ep4-servis-laptop/constants";
+import { Scene1HookDiagnosa } from "./videos/06-ep4-servis-laptop/Scene1HookDiagnosa";
+import { Scene2CekSistemBongkar } from "./videos/06-ep4-servis-laptop/Scene2CekSistemBongkar";
+import { Scene3BersihRepastaUpgrade } from "./videos/06-ep4-servis-laptop/Scene3BersihRepastaUpgrade";
+import { Scene4InstallUlangAplikasi } from "./videos/06-ep4-servis-laptop/Scene4InstallUlangAplikasi";
+import { Scene5UjiGaransiCta } from "./videos/06-ep4-servis-laptop/Scene5UjiGaransiCta";
+import { ServisLaptopFull } from "./videos/06-ep4-servis-laptop/ServisLaptopFull";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -196,6 +213,55 @@ export const RemotionRoot: React.FC = () => {
         fps={EP3_FPS}
         width={EP3_WIDTH}
         height={EP3_HEIGHT}
+      />
+
+      <Composition
+        id="ServisLaptop-Full"
+        component={ServisLaptopFull}
+        durationInFrames={SERVIS_LAPTOP_TOTAL_DURATION}
+        fps={SERVIS_LAPTOP_FPS}
+        width={SERVIS_LAPTOP_WIDTH}
+        height={SERVIS_LAPTOP_HEIGHT}
+      />
+      <Composition
+        id="ServisLaptop-Scene1"
+        component={Scene1HookDiagnosa}
+        durationInFrames={SERVIS_LAPTOP_SCENE1_DURATION}
+        fps={SERVIS_LAPTOP_FPS}
+        width={SERVIS_LAPTOP_WIDTH}
+        height={SERVIS_LAPTOP_HEIGHT}
+      />
+      <Composition
+        id="ServisLaptop-Scene2"
+        component={Scene2CekSistemBongkar}
+        durationInFrames={SERVIS_LAPTOP_SCENE2_DURATION}
+        fps={SERVIS_LAPTOP_FPS}
+        width={SERVIS_LAPTOP_WIDTH}
+        height={SERVIS_LAPTOP_HEIGHT}
+      />
+      <Composition
+        id="ServisLaptop-Scene3"
+        component={Scene3BersihRepastaUpgrade}
+        durationInFrames={SERVIS_LAPTOP_SCENE3_DURATION}
+        fps={SERVIS_LAPTOP_FPS}
+        width={SERVIS_LAPTOP_WIDTH}
+        height={SERVIS_LAPTOP_HEIGHT}
+      />
+      <Composition
+        id="ServisLaptop-Scene4"
+        component={Scene4InstallUlangAplikasi}
+        durationInFrames={SERVIS_LAPTOP_SCENE4_DURATION}
+        fps={SERVIS_LAPTOP_FPS}
+        width={SERVIS_LAPTOP_WIDTH}
+        height={SERVIS_LAPTOP_HEIGHT}
+      />
+      <Composition
+        id="ServisLaptop-Scene5"
+        component={Scene5UjiGaransiCta}
+        durationInFrames={SERVIS_LAPTOP_SCENE5_DURATION}
+        fps={SERVIS_LAPTOP_FPS}
+        width={SERVIS_LAPTOP_WIDTH}
+        height={SERVIS_LAPTOP_HEIGHT}
       />
       <MyComposition />
     </>

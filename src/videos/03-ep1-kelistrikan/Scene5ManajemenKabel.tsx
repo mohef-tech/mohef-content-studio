@@ -488,7 +488,7 @@ export const Scene5ManajemenKabel: React.FC = () => {
 
   return (
     <>
-      <Audio src={staticFile('audio/vo/ep1-scene5.mp3')} volume={1.0} />
+      <Audio src={staticFile('audio/vo/archive/ep1-scene5.mp3')} volume={1.0} />
 
       <AudioStage
         musicSrc="audio/songs/B26-framer-linear-saas-groove.wav"

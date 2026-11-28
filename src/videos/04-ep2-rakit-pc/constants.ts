@@ -90,7 +90,7 @@ export const EP2_BGM = 'audio/songs/B26-framer-linear-saas-groove.wav';
 export const EP2_BGM_LOOP_FRAMES = 300; // file BGM berdurasi tepat 10 detik
 
 /*
- * Timing kata diambil dari WordBoundary edge-tts (public/audio/vo/ep2-sceneN-words.json).
+ * Timing kata diambil dari WordBoundary edge-tts (public/audio/vo/archive/ep2-sceneN-words.json).
  * Teks tampilan disesuaikan (mis. "P-S-U" → "PSU", "en-vi-em-i" → "NVMe").
  */
 export const SCENE1_WORDS: WordItem[] = [

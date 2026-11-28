@@ -651,7 +651,7 @@ export const Scene4CustomApps: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: EP3_COLORS.bg, fontFamily: EP3_FONTS.body }}>
-      <Audio src={staticFile('audio/vo/ep3-scene4.mp3')} volume={1.0} />
+      <Audio src={staticFile('audio/vo/archive/ep3-scene4.mp3')} volume={1.0} />
       <Audio src={staticFile(EP3_BGM)} loop volume={bgmVolume} />
 
       {/* SFX konfirmasi ringan dari KATALOG-AI.md */}

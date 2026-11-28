@@ -1146,7 +1146,7 @@ export const Scene4Airflow: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: EP2_COLORS.bg, fontFamily: EP2_FONTS.body }}>
       {/* Audio VO Scene 4 (regenerated edge-tts) & BGM Auto-Ducking */}
-      <Audio src={staticFile('audio/vo/ep2-scene4.mp3')} volume={1.0} />
+      <Audio src={staticFile('audio/vo/archive/ep2-scene4.mp3')} volume={1.0} />
       <AudioStage
         musicSrc={EP2_BGM}
         words={SCENE4_WORDS}

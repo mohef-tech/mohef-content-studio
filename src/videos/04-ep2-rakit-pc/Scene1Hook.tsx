@@ -558,7 +558,7 @@ export const Scene1Hook: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  // Sinkronisasi ketat terhadap public/audio/vo/ep2-scene1-words.json
+  // Sinkronisasi ketat terhadap public/audio/vo/archive/ep2-scene1-words.json
   const dilemma1Enter = spring({
     frame: frame - 126,
     fps,
@@ -611,7 +611,7 @@ export const Scene1Hook: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: EP2_COLORS.bg, fontFamily: EP2_FONTS.body }}>
       {/* VO & BGM Auto-Ducking (jangan ubah file audio) */}
-      <Audio src={staticFile('audio/vo/ep2-scene1.mp3')} volume={1.0} />
+      <Audio src={staticFile('audio/vo/archive/ep2-scene1.mp3')} volume={1.0} />
       <AudioStage
         musicSrc={EP2_BGM}
         words={SCENE1_WORDS}

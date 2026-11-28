@@ -1,0 +1,32 @@
+[
+  {
+    "scene": "ep4-scene1",
+    "durationSec": 16.296,
+    "frames": 516,
+    "wordCount": 43
+  },
+  {
+    "scene": "ep4-scene2",
+    "durationSec": 16.032,
+    "frames": 508,
+    "wordCount": 37
+  },
+  {
+    "scene": "ep4-scene3",
+    "durationSec": 15.504,
+    "frames": 493,
+    "wordCount": 38
+  },
+  {
+    "scene": "ep4-scene4",
+    "durationSec": 13.992,
+    "frames": 447,
+    "wordCount": 38
+  },
+  {
+    "scene": "ep4-scene5",
+    "durationSec": 16.68,
+    "frames": 528,
+    "wordCount": 31
+  }
+]

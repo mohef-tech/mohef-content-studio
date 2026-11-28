@@ -132,7 +132,7 @@ export const EP3_COLORS = {
 } as const;
 
 /*
- * Timing kata diambil persis dari WordBoundary edge-tts (public/audio/vo/ep3-sceneN-words.json).
+ * Timing kata diambil persis dari WordBoundary edge-tts (public/audio/vo/archive/ep3-sceneN-words.json).
  */
 export const SCENE1_WORDS: WordItem[] = [
   { text: 'Setelah', startMs: 116, endMs: 471 },

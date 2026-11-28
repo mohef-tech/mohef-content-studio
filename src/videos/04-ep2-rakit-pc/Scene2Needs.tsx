@@ -732,7 +732,7 @@ export const Scene2Needs: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  // Sinkronisasi ketat terhadap public/audio/vo/ep2-scene2-words.json
+  // Sinkronisasi ketat terhadap public/audio/vo/archive/ep2-scene2-words.json
   const cardsEnter = spring({
     frame: frame - 42,
     fps,
@@ -858,7 +858,7 @@ export const Scene2Needs: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: EP2_COLORS.bg, fontFamily: EP2_FONTS.body }}>
       {/* Audio VO Scene 2 (existing) & BGM Auto-Ducking */}
-      <Audio src={staticFile('audio/vo/ep2-scene2.mp3')} volume={1.0} />
+      <Audio src={staticFile('audio/vo/archive/ep2-scene2.mp3')} volume={1.0} />
       <AudioStage
         musicSrc={EP2_BGM}
         words={SCENE2_WORDS}

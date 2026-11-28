@@ -1184,7 +1184,7 @@ export const Scene3Assembly: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: EP2_COLORS.bg, fontFamily: EP2_FONTS.body }}>
       {/* Audio VO Scene 3 (regenerated) & BGM Auto-Ducking */}
-      <Audio src={staticFile('audio/vo/ep2-scene3.mp3')} volume={1.0} />
+      <Audio src={staticFile('audio/vo/archive/ep2-scene3.mp3')} volume={1.0} />
       <AudioStage
         musicSrc={EP2_BGM}
         words={SCENE3_WORDS}

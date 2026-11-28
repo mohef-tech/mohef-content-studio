@@ -792,7 +792,7 @@ export const Scene3DriversTuning: React.FC = () => {
 
   return (
     <AbsoluteFill style={{ backgroundColor: EP3_COLORS.bg, fontFamily: EP3_FONTS.body }}>
-      <Audio src={staticFile('audio/vo/ep3-scene3.mp3')} volume={1.0} />
+      <Audio src={staticFile('audio/vo/archive/ep3-scene3.mp3')} volume={1.0} />
       <Audio src={staticFile(EP3_BGM)} loop volume={bgmVolume} />
 
       {/* SFX dari KATALOG-AI.md */}
