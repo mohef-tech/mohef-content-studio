@@ -1,0 +1,22 @@
+{
+  "ep5-scene1": {
+    "durationSeconds": 19.368,
+    "frames": 587
+  },
+  "ep5-scene2": {
+    "durationSeconds": 19.128,
+    "frames": 580
+  },
+  "ep5-scene3": {
+    "durationSeconds": 25.92,
+    "frames": 784
+  },
+  "ep5-scene4": {
+    "durationSeconds": 17.592,
+    "frames": 534
+  },
+  "ep5-scene5": {
+    "durationSeconds": 18.648,
+    "frames": 565
+  }
+}

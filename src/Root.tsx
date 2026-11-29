@@ -68,6 +68,23 @@ import { Scene3BersihRepastaUpgrade } from "./videos/06-ep4-servis-laptop/Scene3
 import { Scene4InstallUlangAplikasi } from "./videos/06-ep4-servis-laptop/Scene4InstallUlangAplikasi";
 import { Scene5UjiGaransiCta } from "./videos/06-ep4-servis-laptop/Scene5UjiGaransiCta";
 import { ServisLaptopFull } from "./videos/06-ep4-servis-laptop/ServisLaptopFull";
+import {
+  KEYBOARD_LCD_FPS,
+  KEYBOARD_LCD_HEIGHT,
+  KEYBOARD_LCD_SCENE1_DURATION,
+  KEYBOARD_LCD_SCENE2_DURATION,
+  KEYBOARD_LCD_SCENE3_DURATION,
+  KEYBOARD_LCD_SCENE4_DURATION,
+  KEYBOARD_LCD_SCENE5_DURATION,
+  KEYBOARD_LCD_TOTAL_DURATION,
+  KEYBOARD_LCD_WIDTH,
+} from "./videos/07-ep5-keyboard-lcd/constants";
+import { KeyboardLcdFull } from "./videos/07-ep5-keyboard-lcd/KeyboardLcdFull";
+import { Scene1HookChat } from "./videos/07-ep5-keyboard-lcd/Scene1HookChat";
+import { Scene2AdminCekKonfirmasi } from "./videos/07-ep5-keyboard-lcd/Scene2AdminCekKonfirmasi";
+import { Scene3EksekusiServis } from "./videos/07-ep5-keyboard-lcd/Scene3EksekusiServis";
+import { Scene4QcKonfirmasiSiap } from "./videos/07-ep5-keyboard-lcd/Scene4QcKonfirmasiSiap";
+import { Scene5SerahTerimaCta } from "./videos/07-ep5-keyboard-lcd/Scene5SerahTerimaCta";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -262,6 +279,54 @@ export const RemotionRoot: React.FC = () => {
         fps={SERVIS_LAPTOP_FPS}
         width={SERVIS_LAPTOP_WIDTH}
         height={SERVIS_LAPTOP_HEIGHT}
+      />
+      <Composition
+        id="KeyboardLcd-Full"
+        component={KeyboardLcdFull}
+        durationInFrames={KEYBOARD_LCD_TOTAL_DURATION}
+        fps={KEYBOARD_LCD_FPS}
+        width={KEYBOARD_LCD_WIDTH}
+        height={KEYBOARD_LCD_HEIGHT}
+      />
+      <Composition
+        id="KeyboardLcd-Scene1"
+        component={Scene1HookChat}
+        durationInFrames={KEYBOARD_LCD_SCENE1_DURATION}
+        fps={KEYBOARD_LCD_FPS}
+        width={KEYBOARD_LCD_WIDTH}
+        height={KEYBOARD_LCD_HEIGHT}
+      />
+      <Composition
+        id="KeyboardLcd-Scene2"
+        component={Scene2AdminCekKonfirmasi}
+        durationInFrames={KEYBOARD_LCD_SCENE2_DURATION}
+        fps={KEYBOARD_LCD_FPS}
+        width={KEYBOARD_LCD_WIDTH}
+        height={KEYBOARD_LCD_HEIGHT}
+      />
+      <Composition
+        id="KeyboardLcd-Scene3"
+        component={Scene3EksekusiServis}
+        durationInFrames={KEYBOARD_LCD_SCENE3_DURATION}
+        fps={KEYBOARD_LCD_FPS}
+        width={KEYBOARD_LCD_WIDTH}
+        height={KEYBOARD_LCD_HEIGHT}
+      />
+      <Composition
+        id="KeyboardLcd-Scene4"
+        component={Scene4QcKonfirmasiSiap}
+        durationInFrames={KEYBOARD_LCD_SCENE4_DURATION}
+        fps={KEYBOARD_LCD_FPS}
+        width={KEYBOARD_LCD_WIDTH}
+        height={KEYBOARD_LCD_HEIGHT}
+      />
+      <Composition
+        id="KeyboardLcd-Scene5"
+        component={Scene5SerahTerimaCta}
+        durationInFrames={KEYBOARD_LCD_SCENE5_DURATION}
+        fps={KEYBOARD_LCD_FPS}
+        width={KEYBOARD_LCD_WIDTH}
+        height={KEYBOARD_LCD_HEIGHT}
       />
       <MyComposition />
     </>
