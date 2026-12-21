@@ -1,0 +1,32 @@
+[
+  {
+    "text": "Komputer",
+    "startMs": 100,
+    "endMs": 538
+  },
+  {
+    "text": "kasir",
+    "startMs": 538,
+    "endMs": 826
+  },
+  {
+    "text": "lemot",
+    "startMs": 825,
+    "endMs": 1063
+  },
+  {
+    "text": "itu",
+    "startMs": 1062,
+    "endMs": 1324
+  },
+  {
+    "text": "bukan",
+    "startMs": 1325,
+    "endMs": 1600
+  },
+  {
+    "text": "takdir",
+    "startMs": 1600,
+    "endMs": 2188
+  }
+]

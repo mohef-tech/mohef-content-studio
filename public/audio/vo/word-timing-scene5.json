@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Komputer",
+    "startMs": 100,
+    "endMs": 588
+  },
+  {
+    "text": "atau",
+    "startMs": 588,
+    "endMs": 788
+  },
+  {
+    "text": "Laptop",
+    "startMs": 788,
+    "endMs": 1126
+  },
+  {
+    "text": "di",
+    "startMs": 1125,
+    "endMs": 1187
+  },
+  {
+    "text": "tempatmu",
+    "startMs": 1188,
+    "endMs": 1613
+  },
+  {
+    "text": "buka",
+    "startMs": 1612,
+    "endMs": 1824
+  },
+  {
+    "text": "aplikasi",
+    "startMs": 1825,
+    "endMs": 2237
+  },
+  {
+    "text": "berapa",
+    "startMs": 2238,
+    "endMs": 2476
+  },
+  {
+    "text": "lama",
+    "startMs": 2475,
+    "endMs": 2937
+  },
+  {
+    "text": "Tulis",
+    "startMs": 3775,
+    "endMs": 4175
+  },
+  {
+    "text": "di",
+    "startMs": 4175,
+    "endMs": 4263
+  },
+  {
+    "text": "komentar",
+    "startMs": 4262,
+    "endMs": 4924
+  }
+]

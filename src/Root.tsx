@@ -40,6 +40,55 @@ import {
   EP1_TOTAL_DURATION,
   Ep1KelistrikanFull,
 } from "./videos/03-ep1-kelistrikan/Ep1KelistrikanFull";
+import {
+  KOMPUTER_LEMOT_FPS,
+  KOMPUTER_LEMOT_HEIGHT,
+  KOMPUTER_LEMOT_S1_DURATION,
+  KOMPUTER_LEMOT_WIDTH,
+  Scene1HookKasir,
+} from "./videos/04-komputer-lemot/Scene1HookKasir";
+import {
+  KOMPUTER_LEMOT_S2_DURATION,
+  KOMPUTER_LEMOT_S2_FPS,
+  KOMPUTER_LEMOT_S2_HEIGHT,
+  KOMPUTER_LEMOT_S2_WIDTH,
+  Scene2MasalahKasir,
+} from "./videos/04-komputer-lemot/Scene2MasalahKasir";
+import {
+  KOMPUTER_LEMOT_S3_DURATION,
+  KOMPUTER_LEMOT_S3_FPS,
+  KOMPUTER_LEMOT_S3_HEIGHT,
+  KOMPUTER_LEMOT_S3_WIDTH,
+  Scene3AkarMasalah,
+} from "./videos/04-komputer-lemot/Scene3AkarMasalah";
+import {
+  KOMPUTER_LEMOT_S4_DURATION,
+  KOMPUTER_LEMOT_S4_FPS,
+  KOMPUTER_LEMOT_S4_HEIGHT,
+  KOMPUTER_LEMOT_S4_WIDTH,
+  Scene4PerawatanHasil,
+} from "./videos/04-komputer-lemot/Scene4PerawatanHasil";
+import {
+  KOMPUTER_LEMOT_S5_DURATION,
+  KOMPUTER_LEMOT_S5_FPS,
+  KOMPUTER_LEMOT_S5_HEIGHT,
+  KOMPUTER_LEMOT_S5_WIDTH,
+  Scene5TanyaPenonton,
+} from "./videos/04-komputer-lemot/Scene5TanyaPenonton";
+import {
+  KOMPUTER_LEMOT_S6_DURATION,
+  KOMPUTER_LEMOT_S6_FPS,
+  KOMPUTER_LEMOT_S6_HEIGHT,
+  KOMPUTER_LEMOT_S6_WIDTH,
+  Scene6CtaEndCard,
+} from "./videos/04-komputer-lemot/Scene6CtaEndCard";
+import {
+  KOMPUTER_LEMOT_FULL_DURATION,
+  KOMPUTER_LEMOT_FULL_FPS,
+  KOMPUTER_LEMOT_FULL_HEIGHT,
+  KOMPUTER_LEMOT_FULL_WIDTH,
+  KomputerLemotFull,
+} from "./videos/04-komputer-lemot/KomputerLemotFull";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -195,6 +244,62 @@ export const RemotionRoot: React.FC = () => {
         fps={EP1_FPS}
         width={EP1_WIDTH}
         height={EP1_HEIGHT}
+      />
+      <Composition
+        id="KomputerLemot-Scene1"
+        component={Scene1HookKasir}
+        durationInFrames={KOMPUTER_LEMOT_S1_DURATION}
+        fps={KOMPUTER_LEMOT_FPS}
+        width={KOMPUTER_LEMOT_WIDTH}
+        height={KOMPUTER_LEMOT_HEIGHT}
+      />
+      <Composition
+        id="KomputerLemot-Scene2"
+        component={Scene2MasalahKasir}
+        durationInFrames={KOMPUTER_LEMOT_S2_DURATION}
+        fps={KOMPUTER_LEMOT_S2_FPS}
+        width={KOMPUTER_LEMOT_S2_WIDTH}
+        height={KOMPUTER_LEMOT_S2_HEIGHT}
+      />
+      <Composition
+        id="KomputerLemot-Scene3"
+        component={Scene3AkarMasalah}
+        durationInFrames={KOMPUTER_LEMOT_S3_DURATION}
+        fps={KOMPUTER_LEMOT_S3_FPS}
+        width={KOMPUTER_LEMOT_S3_WIDTH}
+        height={KOMPUTER_LEMOT_S3_HEIGHT}
+      />
+      <Composition
+        id="KomputerLemot-Scene4"
+        component={Scene4PerawatanHasil}
+        durationInFrames={KOMPUTER_LEMOT_S4_DURATION}
+        fps={KOMPUTER_LEMOT_S4_FPS}
+        width={KOMPUTER_LEMOT_S4_WIDTH}
+        height={KOMPUTER_LEMOT_S4_HEIGHT}
+      />
+      <Composition
+        id="KomputerLemot-Scene5"
+        component={Scene5TanyaPenonton}
+        durationInFrames={KOMPUTER_LEMOT_S5_DURATION}
+        fps={KOMPUTER_LEMOT_S5_FPS}
+        width={KOMPUTER_LEMOT_S5_WIDTH}
+        height={KOMPUTER_LEMOT_S5_HEIGHT}
+      />
+      <Composition
+        id="KomputerLemot-Scene6"
+        component={Scene6CtaEndCard}
+        durationInFrames={KOMPUTER_LEMOT_S6_DURATION}
+        fps={KOMPUTER_LEMOT_S6_FPS}
+        width={KOMPUTER_LEMOT_S6_WIDTH}
+        height={KOMPUTER_LEMOT_S6_HEIGHT}
+      />
+      <Composition
+        id="KomputerLemot-Full"
+        component={KomputerLemotFull}
+        durationInFrames={KOMPUTER_LEMOT_FULL_DURATION}
+        fps={KOMPUTER_LEMOT_FULL_FPS}
+        width={KOMPUTER_LEMOT_FULL_WIDTH}
+        height={KOMPUTER_LEMOT_FULL_HEIGHT}
       />
       <MyComposition />
     </>

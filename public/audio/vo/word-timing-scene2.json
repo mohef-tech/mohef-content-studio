@@ -1,0 +1,52 @@
+[
+  {
+    "text": "Buka",
+    "startMs": 112,
+    "endMs": 362
+  },
+  {
+    "text": "aplikasi",
+    "startMs": 362,
+    "endMs": 812
+  },
+  {
+    "text": "lemot",
+    "startMs": 812,
+    "endMs": 1074
+  },
+  {
+    "text": "muter",
+    "startMs": 1075,
+    "endMs": 1300
+  },
+  {
+    "text": "terus",
+    "startMs": 1300,
+    "endMs": 1750
+  },
+  {
+    "text": "antrean",
+    "startMs": 2012,
+    "endMs": 2362
+  },
+  {
+    "text": "menunggu",
+    "startMs": 2362,
+    "endMs": 2950
+  },
+  {
+    "text": "yang",
+    "startMs": 3200,
+    "endMs": 3388
+  },
+  {
+    "text": "disalahkan",
+    "startMs": 3388,
+    "endMs": 3876
+  },
+  {
+    "text": "kasirnya",
+    "startMs": 3875,
+    "endMs": 4525
+  }
+]
