@@ -1,0 +1,132 @@
+[
+  {
+    "text": "Order",
+    "startMs": 100,
+    "endMs": 475
+  },
+  {
+    "text": "lewat",
+    "startMs": 475,
+    "endMs": 725
+  },
+  {
+    "text": "chat",
+    "startMs": 725,
+    "endMs": 912
+  },
+  {
+    "text": "juga",
+    "startMs": 912,
+    "endMs": 1150
+  },
+  {
+    "text": "rawan",
+    "startMs": 1150,
+    "endMs": 1388
+  },
+  {
+    "text": "salah",
+    "startMs": 1388,
+    "endMs": 1612
+  },
+  {
+    "text": "catat",
+    "startMs": 1612,
+    "endMs": 2000
+  },
+  {
+    "text": "dan",
+    "startMs": 2000,
+    "endMs": 2162
+  },
+  {
+    "text": "rekap",
+    "startMs": 2162,
+    "endMs": 2412
+  },
+  {
+    "text": "manual",
+    "startMs": 2412,
+    "endMs": 2688
+  },
+  {
+    "text": "pusing",
+    "startMs": 2688,
+    "endMs": 3088
+  },
+  {
+    "text": "dan",
+    "startMs": 3088,
+    "endMs": 3250
+  },
+  {
+    "text": "melelahkan",
+    "startMs": 3250,
+    "endMs": 3962
+  },
+  {
+    "text": "Websaet",
+    "startMs": 4812,
+    "endMs": 5300
+  },
+  {
+    "text": "bisa",
+    "startMs": 5300,
+    "endMs": 5512
+  },
+  {
+    "text": "dikembangkan",
+    "startMs": 5512,
+    "endMs": 6038
+  },
+  {
+    "text": "jadi",
+    "startMs": 6038,
+    "endMs": 6225
+  },
+  {
+    "text": "e-commerce",
+    "startMs": 6225,
+    "endMs": 6625
+  },
+  {
+    "text": "milik",
+    "startMs": 6625,
+    "endMs": 6838
+  },
+  {
+    "text": "sendiri",
+    "startMs": 6838,
+    "endMs": 7388
+  },
+  {
+    "text": "keranjang",
+    "startMs": 7662,
+    "endMs": 8312
+  },
+  {
+    "text": "checkout",
+    "startMs": 8575,
+    "endMs": 9188
+  },
+  {
+    "text": "sampai",
+    "startMs": 9400,
+    "endMs": 9725
+  },
+  {
+    "text": "pembayaran",
+    "startMs": 9725,
+    "endMs": 10200
+  },
+  {
+    "text": "lebih",
+    "startMs": 10200,
+    "endMs": 10412
+  },
+  {
+    "text": "tertata",
+    "startMs": 10412,
+    "endMs": 11050
+  }
+]
