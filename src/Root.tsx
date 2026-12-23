@@ -89,6 +89,28 @@ import {
   KOMPUTER_LEMOT_FULL_WIDTH,
   KomputerLemotFull,
 } from "./videos/04-komputer-lemot/KomputerLemotFull";
+import {
+  PC_VS_TAB_FPS,
+  PC_VS_TAB_HEIGHT,
+  PC_VS_TAB_S1_DURATION,
+  PC_VS_TAB_WIDTH,
+} from "./videos/05-pc-vs-tablet/constants";
+import { Scene1OpeningVs } from "./videos/05-pc-vs-tablet/Scene1OpeningVs";
+import { PC_VS_TAB_S2_DURATION } from "./videos/05-pc-vs-tablet/scene2Constants";
+import { Scene2Rounds12 } from "./videos/05-pc-vs-tablet/Scene2Rounds12";
+import { PC_VS_TAB_S3_DURATION } from "./videos/05-pc-vs-tablet/scene3Constants";
+import { Scene3Rounds34 } from "./videos/05-pc-vs-tablet/Scene3Rounds34";
+import { PC_VS_TAB_S4_DURATION } from "./videos/05-pc-vs-tablet/scene4Constants";
+import { Scene4Round5Conclusion } from "./videos/05-pc-vs-tablet/Scene4Round5Conclusion";
+import { PC_VS_TAB_S5_DURATION } from "./videos/05-pc-vs-tablet/scene5Constants";
+import { Scene5ClosingCta } from "./videos/05-pc-vs-tablet/Scene5ClosingCta";
+import {
+  PC_VS_TAB_FULL_DURATION,
+  PC_VS_TAB_FULL_FPS,
+  PC_VS_TAB_FULL_HEIGHT,
+  PC_VS_TAB_FULL_WIDTH,
+  PcVsTabletFull,
+} from "./videos/05-pc-vs-tablet/PcVsTabletFull";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -300,6 +322,54 @@ export const RemotionRoot: React.FC = () => {
         fps={KOMPUTER_LEMOT_FULL_FPS}
         width={KOMPUTER_LEMOT_FULL_WIDTH}
         height={KOMPUTER_LEMOT_FULL_HEIGHT}
+      />
+      <Composition
+        id="PcVsTablet-Scene1"
+        component={Scene1OpeningVs}
+        durationInFrames={PC_VS_TAB_S1_DURATION}
+        fps={PC_VS_TAB_FPS}
+        width={PC_VS_TAB_WIDTH}
+        height={PC_VS_TAB_HEIGHT}
+      />
+      <Composition
+        id="PcVsTablet-Scene2"
+        component={Scene2Rounds12}
+        durationInFrames={PC_VS_TAB_S2_DURATION}
+        fps={PC_VS_TAB_FPS}
+        width={PC_VS_TAB_WIDTH}
+        height={PC_VS_TAB_HEIGHT}
+      />
+      <Composition
+        id="PcVsTablet-Scene3"
+        component={Scene3Rounds34}
+        durationInFrames={PC_VS_TAB_S3_DURATION}
+        fps={PC_VS_TAB_FPS}
+        width={PC_VS_TAB_WIDTH}
+        height={PC_VS_TAB_HEIGHT}
+      />
+      <Composition
+        id="PcVsTablet-Scene4"
+        component={Scene4Round5Conclusion}
+        durationInFrames={PC_VS_TAB_S4_DURATION}
+        fps={PC_VS_TAB_FPS}
+        width={PC_VS_TAB_WIDTH}
+        height={PC_VS_TAB_HEIGHT}
+      />
+      <Composition
+        id="PcVsTablet-Scene5"
+        component={Scene5ClosingCta}
+        durationInFrames={PC_VS_TAB_S5_DURATION}
+        fps={PC_VS_TAB_FPS}
+        width={PC_VS_TAB_WIDTH}
+        height={PC_VS_TAB_HEIGHT}
+      />
+      <Composition
+        id="PcVsTablet-Full"
+        component={PcVsTabletFull}
+        durationInFrames={PC_VS_TAB_FULL_DURATION}
+        fps={PC_VS_TAB_FULL_FPS}
+        width={PC_VS_TAB_FULL_WIDTH}
+        height={PC_VS_TAB_FULL_HEIGHT}
       />
       <MyComposition />
     </>
