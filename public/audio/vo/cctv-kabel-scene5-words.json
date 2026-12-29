@@ -1,0 +1,163 @@
+[
+  {
+    "text": "Di",
+    "startMs": 2450,
+    "endMs": 2756
+  },
+  {
+    "text": "tokomu",
+    "startMs": 2756,
+    "endMs": 3487,
+    "role": "keyword"
+  },
+  {
+    "text": "atau",
+    "startMs": 4750,
+    "endMs": 5162
+  },
+  {
+    "text": "rumahmu",
+    "startMs": 5162,
+    "endMs": 5521,
+    "role": "keyword"
+  },
+  {
+    "text": "sekarang",
+    "startMs": 5521,
+    "endMs": 6186
+  },
+  {
+    "text": "CCTV-nya",
+    "startMs": 8652,
+    "endMs": 9463,
+    "role": "keyword"
+  },
+  {
+    "text": "pakai",
+    "startMs": 9463,
+    "endMs": 9769,
+    "role": "keyword"
+  },
+  {
+    "text": "kabel,",
+    "startMs": 9769,
+    "endMs": 10380,
+    "role": "keyword"
+  },
+  {
+    "text": "tanpa",
+    "startMs": 10750,
+    "endMs": 11162,
+    "role": "keyword"
+  },
+  {
+    "text": "kabel,",
+    "startMs": 11162,
+    "endMs": 11787,
+    "role": "keyword"
+  },
+  {
+    "text": "atau",
+    "startMs": 12150,
+    "endMs": 12509
+  },
+  {
+    "text": "bahkan",
+    "startMs": 12509,
+    "endMs": 12868
+  },
+  {
+    "text": "belum",
+    "startMs": 12868,
+    "endMs": 13068,
+    "role": "keyword"
+  },
+  {
+    "text": "ada?",
+    "startMs": 13068,
+    "endMs": 13599,
+    "role": "keyword"
+  },
+  {
+    "text": "Tulis",
+    "startMs": 14051,
+    "endMs": 14476,
+    "role": "keyword"
+  },
+  {
+    "text": "di",
+    "startMs": 14476,
+    "endMs": 14569
+  },
+  {
+    "text": "komentar.",
+    "startMs": 14569,
+    "endMs": 15287,
+    "role": "keyword"
+  },
+  {
+    "text": "Kalau",
+    "startMs": 16902,
+    "endMs": 17194
+  },
+  {
+    "text": "niat",
+    "startMs": 17194,
+    "endMs": 17447
+  },
+  {
+    "text": "memasang",
+    "startMs": 17447,
+    "endMs": 17872
+  },
+  {
+    "text": "mau",
+    "startMs": 17872,
+    "endMs": 18032
+  },
+  {
+    "text": "ditata",
+    "startMs": 18032,
+    "endMs": 18364,
+    "role": "keyword"
+  },
+  {
+    "text": "sekalian,",
+    "startMs": 18364,
+    "endMs": 19136
+  },
+  {
+    "text": "konsultasi",
+    "startMs": 19551,
+    "endMs": 20242,
+    "role": "keyword"
+  },
+  {
+    "text": "dulu",
+    "startMs": 20242,
+    "endMs": 20442
+  },
+  {
+    "text": "gratis,",
+    "startMs": 20442,
+    "endMs": 21120,
+    "role": "keyword"
+  },
+  {
+    "text": "bersama",
+    "startMs": 21450,
+    "endMs": 22022
+  },
+  {
+    "text": "Mohef",
+    "startMs": 22022,
+    "endMs": 22421,
+    "role": "keyword"
+  },
+  {
+    "text": "Tech.",
+    "startMs": 22421,
+    "endMs": 22873,
+    "role": "keyword"
+  }
+]

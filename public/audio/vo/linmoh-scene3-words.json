@@ -1,0 +1,102 @@
+[
+  {
+    "text": "Kami",
+    "startMs": 100,
+    "endMs": 350
+  },
+  {
+    "text": "lagi",
+    "startMs": 350,
+    "endMs": 562
+  },
+  {
+    "text": "bangun",
+    "startMs": 562,
+    "endMs": 938
+  },
+  {
+    "text": "dan",
+    "startMs": 938,
+    "endMs": 1075
+  },
+  {
+    "text": "uji",
+    "startMs": 1075,
+    "endMs": 1325
+  },
+  {
+    "text": "lin-moh",
+    "startMs": 1325,
+    "endMs": 1862
+  },
+  {
+    "text": "Pairing",
+    "startMs": 2712,
+    "endMs": 3012
+  },
+  {
+    "text": "Mek",
+    "startMs": 3012,
+    "endMs": 3200
+  },
+  {
+    "text": "dan",
+    "startMs": 3200,
+    "endMs": 3362
+  },
+  {
+    "text": "Android",
+    "startMs": 3362,
+    "endMs": 3725
+  },
+  {
+    "text": "cukup",
+    "startMs": 3725,
+    "endMs": 3975
+  },
+  {
+    "text": "scan",
+    "startMs": 3975,
+    "endMs": 4200
+  },
+  {
+    "text": "kiu-ar",
+    "startMs": 4200,
+    "endMs": 4538
+  },
+  {
+    "text": "dan",
+    "startMs": 4538,
+    "endMs": 4700
+  },
+  {
+    "text": "cocokkan",
+    "startMs": 4700,
+    "endMs": 5125
+  },
+  {
+    "text": "kode",
+    "startMs": 5125,
+    "endMs": 5312
+  },
+  {
+    "text": "es-a-es",
+    "startMs": 5312,
+    "endMs": 5975
+  },
+  {
+    "text": "tanpa",
+    "startMs": 6225,
+    "endMs": 6525
+  },
+  {
+    "text": "login",
+    "startMs": 6525,
+    "endMs": 6788
+  },
+  {
+    "text": "akun",
+    "startMs": 6788,
+    "endMs": 7288
+  }
+]

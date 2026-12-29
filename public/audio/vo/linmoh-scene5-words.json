@@ -1,0 +1,102 @@
+[
+  {
+    "text": "Clipboard",
+    "startMs": 100,
+    "endMs": 575
+  },
+  {
+    "text": "juga",
+    "startMs": 575,
+    "endMs": 862
+  },
+  {
+    "text": "jalan",
+    "startMs": 862,
+    "endMs": 1150
+  },
+  {
+    "text": "dua",
+    "startMs": 1150,
+    "endMs": 1300
+  },
+  {
+    "text": "arah",
+    "startMs": 1300,
+    "endMs": 1762
+  },
+  {
+    "text": "Copy",
+    "startMs": 2600,
+    "endMs": 2862
+  },
+  {
+    "text": "di",
+    "startMs": 2862,
+    "endMs": 2962
+  },
+  {
+    "text": "Mek",
+    "startMs": 2962,
+    "endMs": 3300
+  },
+  {
+    "text": "paste",
+    "startMs": 3525,
+    "endMs": 3838
+  },
+  {
+    "text": "di",
+    "startMs": 3838,
+    "endMs": 3938
+  },
+  {
+    "text": "HP",
+    "startMs": 3938,
+    "endMs": 4462
+  },
+  {
+    "text": "Copy",
+    "startMs": 5300,
+    "endMs": 5562
+  },
+  {
+    "text": "di",
+    "startMs": 5562,
+    "endMs": 5662
+  },
+  {
+    "text": "HP",
+    "startMs": 5662,
+    "endMs": 6188
+  },
+  {
+    "text": "satu",
+    "startMs": 6412,
+    "endMs": 6725
+  },
+  {
+    "text": "ketuk",
+    "startMs": 6725,
+    "endMs": 6950
+  },
+  {
+    "text": "tile",
+    "startMs": 6950,
+    "endMs": 7425
+  },
+  {
+    "text": "paste",
+    "startMs": 7650,
+    "endMs": 7988
+  },
+  {
+    "text": "di",
+    "startMs": 7988,
+    "endMs": 8100
+  },
+  {
+    "text": "Mek",
+    "startMs": 8100,
+    "endMs": 8438
+  }
+]

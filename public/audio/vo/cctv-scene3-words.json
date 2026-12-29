@@ -1,0 +1,112 @@
+[
+  {
+    "text": "Di",
+    "startMs": 101,
+    "endMs": 300
+  },
+  {
+    "text": "sinilah",
+    "startMs": 300,
+    "endMs": 739
+  },
+  {
+    "text": "CCTV",
+    "startMs": 739,
+    "endMs": 1298
+  },
+  {
+    "text": "bekerja",
+    "startMs": 1298,
+    "endMs": 2002
+  },
+  {
+    "text": "Titik",
+    "startMs": 2912,
+    "endMs": 3165
+  },
+  {
+    "text": "kamera",
+    "startMs": 3165,
+    "endMs": 3497
+  },
+  {
+    "text": "ditata",
+    "startMs": 3497,
+    "endMs": 3856
+  },
+  {
+    "text": "menutup",
+    "startMs": 3856,
+    "endMs": 4189
+  },
+  {
+    "text": "kasir",
+    "startMs": 4189,
+    "endMs": 4761
+  },
+  {
+    "text": "rak",
+    "startMs": 6040,
+    "endMs": 6239
+  },
+  {
+    "text": "barang",
+    "startMs": 6239,
+    "endMs": 6771
+  },
+  {
+    "text": "pintu",
+    "startMs": 8024,
+    "endMs": 8290
+  },
+  {
+    "text": "depan",
+    "startMs": 8290,
+    "endMs": 8808
+  },
+  {
+    "text": "sampai",
+    "startMs": 10074,
+    "endMs": 10473
+  },
+  {
+    "text": "pintu",
+    "startMs": 10473,
+    "endMs": 10753
+  },
+  {
+    "text": "belakang",
+    "startMs": 10753,
+    "endMs": 11378
+  },
+  {
+    "text": "Tidak",
+    "startMs": 12267,
+    "endMs": 12533
+  },
+  {
+    "text": "ada",
+    "startMs": 12533,
+    "endMs": 12706
+  },
+  {
+    "text": "sudut",
+    "startMs": 12706,
+    "endMs": 13065
+  },
+  {
+    "text": "yang",
+    "startMs": 13065,
+    "endMs": 13198
+  },
+  {
+    "text": "dibiarkan",
+    "startMs": 13198,
+    "endMs": 13690
+  },
+  {
+    "text": "buta",
+    "startMs": 13690,
+    "endMs": 14235
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "text": "Salah",
+    "startMs": 560,
+    "endMs": 999,
+    "role": "support"
+  },
+  {
+    "text": "pilih,",
+    "startMs": 999,
+    "endMs": 1637,
+    "role": "keyword"
+  },
+  {
+    "text": "pas",
+    "startMs": 2460,
+    "endMs": 2699
+  },
+  {
+    "text": "kejadian",
+    "startMs": 2699,
+    "endMs": 3164,
+    "role": "keyword"
+  },
+  {
+    "text": "penting",
+    "startMs": 3164,
+    "endMs": 3563,
+    "role": "keyword"
+  },
+  {
+    "text": "atau",
+    "startMs": 3563,
+    "endMs": 3843
+  },
+  {
+    "text": "diperlukan",
+    "startMs": 3843,
+    "endMs": 4627
+  },
+  {
+    "text": "gambarnya",
+    "startMs": 5010,
+    "endMs": 5648
+  },
+  {
+    "text": "malah",
+    "startMs": 5648,
+    "endMs": 5874
+  },
+  {
+    "text": "berhenti.",
+    "startMs": 5874,
+    "endMs": 6592,
+    "role": "keyword"
+  },
+  {
+    "text": "Rekaman",
+    "startMs": 7910,
+    "endMs": 8442,
+    "role": "keyword"
+  },
+  {
+    "text": "yang",
+    "startMs": 8442,
+    "endMs": 8628
+  },
+  {
+    "text": "paling",
+    "startMs": 8628,
+    "endMs": 8907
+  },
+  {
+    "text": "dibutuhkan",
+    "startMs": 8907,
+    "endMs": 9732,
+    "role": "keyword"
+  },
+  {
+    "text": "justru",
+    "startMs": 10180,
+    "endMs": 10658
+  },
+  {
+    "text": "hilang",
+    "startMs": 10659,
+    "endMs": 11004,
+    "role": "keyword"
+  },
+  {
+    "text": "tidak",
+    "startMs": 11004,
+    "endMs": 11217,
+    "role": "keyword"
+  },
+  {
+    "text": "ada.",
+    "startMs": 11217,
+    "endMs": 11696,
+    "role": "keyword"
+  }
+]

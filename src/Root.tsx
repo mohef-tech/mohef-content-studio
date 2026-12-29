@@ -118,28 +118,96 @@ import { Composition } from "remotion";
 //   TEST_ISO_HEIGHT,
 //   TEST_ISO_WIDTH,
 // } from "./videos/test-iso-lowpoly/palette";
-import { Scene1WebVsIgWa } from "./videos/06-website-vs-igwa/Scene1WebVsIgWa";
+// import { Scene1WebVsIgWa } from "./videos/06-website-vs-igwa/Scene1WebVsIgWa";
+// import {
+//   FPS as WEB_IGWA_FPS,
+//   HEIGHT as WEB_IGWA_HEIGHT,
+//   S1_DURATION as WEB_IGWA_S1_DURATION,
+//   WIDTH as WEB_IGWA_WIDTH,
+// } from "./videos/06-website-vs-igwa/scene1Timeline";
+// import { Scene2WebVsIgWa } from "./videos/06-website-vs-igwa/Scene2WebVsIgWa";
+// import { S2_DURATION as WEB_IGWA_S2_DURATION } from "./videos/06-website-vs-igwa/scene2Timeline";
+// import { Scene3WebVsIgWa } from "./videos/06-website-vs-igwa/Scene3WebVsIgWa";
+// import { S3_DURATION as WEB_IGWA_S3_DURATION } from "./videos/06-website-vs-igwa/scene3Timeline";
+// import { Scene4WebVsIgWa } from "./videos/06-website-vs-igwa/Scene4WebVsIgWa";
+// import { S4_DURATION as WEB_IGWA_S4_DURATION } from "./videos/06-website-vs-igwa/scene4Timeline";
+// import { Scene5WebVsIgWa } from "./videos/06-website-vs-igwa/Scene5WebVsIgWa";
+// import { S5_DURATION as WEB_IGWA_S5_DURATION } from "./videos/06-website-vs-igwa/scene5Timeline";
+// import {
+//   WEB_IGWA_FULL_DURATION,
+//   WEB_IGWA_FULL_FPS,
+//   WEB_IGWA_FULL_HEIGHT,
+//   WEB_IGWA_FULL_WIDTH,
+//   WebsiteVsIgWaFull,
+// } from "./videos/06-website-vs-igwa/WebsiteVsIgWaFull";
 import {
-  FPS as WEB_IGWA_FPS,
-  HEIGHT as WEB_IGWA_HEIGHT,
-  S1_DURATION as WEB_IGWA_S1_DURATION,
-  WIDTH as WEB_IGWA_WIDTH,
-} from "./videos/06-website-vs-igwa/scene1Timeline";
-import { Scene2WebVsIgWa } from "./videos/06-website-vs-igwa/Scene2WebVsIgWa";
-import { S2_DURATION as WEB_IGWA_S2_DURATION } from "./videos/06-website-vs-igwa/scene2Timeline";
-import { Scene3WebVsIgWa } from "./videos/06-website-vs-igwa/Scene3WebVsIgWa";
-import { S3_DURATION as WEB_IGWA_S3_DURATION } from "./videos/06-website-vs-igwa/scene3Timeline";
-import { Scene4WebVsIgWa } from "./videos/06-website-vs-igwa/Scene4WebVsIgWa";
-import { S4_DURATION as WEB_IGWA_S4_DURATION } from "./videos/06-website-vs-igwa/scene4Timeline";
-import { Scene5WebVsIgWa } from "./videos/06-website-vs-igwa/Scene5WebVsIgWa";
-import { S5_DURATION as WEB_IGWA_S5_DURATION } from "./videos/06-website-vs-igwa/scene5Timeline";
+  LINMOH_FULL_DURATION,
+  LINMOH_FULL_FPS,
+  LINMOH_FULL_HEIGHT,
+  LINMOH_FULL_WIDTH,
+  LinMohFull,
+} from "./videos/07-linmoh/LinMohFull";
+import { Scene1Hook } from "./videos/07-linmoh/Scene1Hook";
+import { Scene2Repetition } from "./videos/07-linmoh/Scene2Repetition";
+import { Scene3Pairing } from "./videos/07-linmoh/Scene3Pairing";
+import { Scene4Transfer } from "./videos/07-linmoh/Scene4Transfer";
+import { Scene5Clipboard } from "./videos/07-linmoh/Scene5Clipboard";
+import { Scene6EndCard } from "./videos/07-linmoh/Scene6EndCard";
 import {
-  WEB_IGWA_FULL_DURATION,
-  WEB_IGWA_FULL_FPS,
-  WEB_IGWA_FULL_HEIGHT,
-  WEB_IGWA_FULL_WIDTH,
-  WebsiteVsIgWaFull,
-} from "./videos/06-website-vs-igwa/WebsiteVsIgWaFull";
+  LINMOH_DURATIONS,
+  LINMOH_FPS,
+  LINMOH_HEIGHT,
+  LINMOH_WIDTH,
+} from "./videos/07-linmoh/timeline";
+import {
+  CYBER_FPS,
+  CYBER_FULL_DURATION,
+  CYBER_HEIGHT,
+  CYBER_S1_DURATION,
+  CYBER_S2_DURATION,
+  CYBER_S3_DURATION,
+  CYBER_S4_DURATION,
+  CYBER_S5_DURATION,
+  CYBER_WIDTH,
+  CyberSecurityFull,
+  Scene1PasswordSama,
+  Scene2AkunBocor,
+  Scene3SistemSendiri,
+  Scene4NilaiJual,
+  Scene5Cta,
+} from "./videos/08-cyber-security";
+import {
+  CCTV_FPS,
+  CCTV_FULL_DURATION,
+  CCTV_HEIGHT,
+  CCTV_S1_DURATION,
+  CCTV_S2_DURATION,
+  CCTV_S3_DURATION,
+  CCTV_S4_DURATION,
+  CCTV_S5_DURATION,
+  CCTV_WIDTH,
+  CctvFull,
+  Scene1OpeningShop,
+  Scene2NightBlindSpots,
+  Scene3CctvCoverage,
+  Scene4SellingValue,
+  Scene5ClosingCta,
+} from "./videos/09-cctv";
+import {
+  CCTV_CMP_FPS,
+  CCTV_CMP_HEIGHT,
+  CCTV_CMP_S1_DURATION,
+  CCTV_CMP_S2_DURATION,
+  CCTV_CMP_S3_DURATION,
+  CCTV_CMP_S4_DURATION,
+  CCTV_CMP_S5_DURATION,
+  CCTV_CMP_WIDTH,
+  Scene1KabelVsTanpaKabel,
+  Scene2KabelVsTanpaKabel,
+  Scene3KabelVsTanpaKabel,
+  Scene4KabelVsTanpaKabel,
+  Scene5KabelVsTanpaKabel,
+} from "./videos/10-cctv-kabel-vs-tanpa-kabel";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -409,7 +477,6 @@ export const RemotionRoot: React.FC = () => {
         width={TEST_ISO_WIDTH}
         height={TEST_ISO_HEIGHT}
       />
-      */}
       <Composition
         id="WebsiteVsIgWa-Scene1"
         component={Scene1WebVsIgWa}
@@ -457,6 +524,199 @@ export const RemotionRoot: React.FC = () => {
         fps={WEB_IGWA_FULL_FPS}
         width={WEB_IGWA_FULL_WIDTH}
         height={WEB_IGWA_FULL_HEIGHT}
+      />
+      */}
+      <Composition
+        id="LinMoh-Full"
+        component={LinMohFull}
+        durationInFrames={LINMOH_FULL_DURATION}
+        fps={LINMOH_FULL_FPS}
+        width={LINMOH_FULL_WIDTH}
+        height={LINMOH_FULL_HEIGHT}
+      />
+      <Composition
+        id="LinMoh-Scene1"
+        component={Scene1Hook}
+        durationInFrames={LINMOH_DURATIONS.s1}
+        fps={LINMOH_FPS}
+        width={LINMOH_WIDTH}
+        height={LINMOH_HEIGHT}
+      />
+      <Composition
+        id="LinMoh-Scene2"
+        component={Scene2Repetition}
+        durationInFrames={LINMOH_DURATIONS.s2}
+        fps={LINMOH_FPS}
+        width={LINMOH_WIDTH}
+        height={LINMOH_HEIGHT}
+      />
+      <Composition
+        id="LinMoh-Scene3"
+        component={Scene3Pairing}
+        durationInFrames={LINMOH_DURATIONS.s3}
+        fps={LINMOH_FPS}
+        width={LINMOH_WIDTH}
+        height={LINMOH_HEIGHT}
+      />
+      <Composition
+        id="LinMoh-Scene4"
+        component={Scene4Transfer}
+        durationInFrames={LINMOH_DURATIONS.s4}
+        fps={LINMOH_FPS}
+        width={LINMOH_WIDTH}
+        height={LINMOH_HEIGHT}
+      />
+      <Composition
+        id="LinMoh-Scene5"
+        component={Scene5Clipboard}
+        durationInFrames={LINMOH_DURATIONS.s5}
+        fps={LINMOH_FPS}
+        width={LINMOH_WIDTH}
+        height={LINMOH_HEIGHT}
+      />
+      <Composition
+        id="LinMoh-Scene6"
+        component={Scene6EndCard}
+        durationInFrames={LINMOH_DURATIONS.s6}
+        fps={LINMOH_FPS}
+        width={LINMOH_WIDTH}
+        height={LINMOH_HEIGHT}
+      />
+      <Composition
+        id="CyberSecurity-Scene1"
+        component={Scene1PasswordSama}
+        durationInFrames={CYBER_S1_DURATION}
+        fps={CYBER_FPS}
+        width={CYBER_WIDTH}
+        height={CYBER_HEIGHT}
+      />
+      <Composition
+        id="CyberSecurity-Scene2"
+        component={Scene2AkunBocor}
+        durationInFrames={CYBER_S2_DURATION}
+        fps={CYBER_FPS}
+        width={CYBER_WIDTH}
+        height={CYBER_HEIGHT}
+      />
+      <Composition
+        id="CyberSecurity-Scene3"
+        component={Scene3SistemSendiri}
+        durationInFrames={CYBER_S3_DURATION}
+        fps={CYBER_FPS}
+        width={CYBER_WIDTH}
+        height={CYBER_HEIGHT}
+      />
+      <Composition
+        id="CyberSecurity-Scene4"
+        component={Scene4NilaiJual}
+        durationInFrames={CYBER_S4_DURATION}
+        fps={CYBER_FPS}
+        width={CYBER_WIDTH}
+        height={CYBER_HEIGHT}
+      />
+      <Composition
+        id="CyberSecurity-Scene5"
+        component={Scene5Cta}
+        durationInFrames={CYBER_S5_DURATION}
+        fps={CYBER_FPS}
+        width={CYBER_WIDTH}
+        height={CYBER_HEIGHT}
+      />
+      <Composition
+        id="CyberSecurity-Full"
+        component={CyberSecurityFull}
+        durationInFrames={CYBER_FULL_DURATION}
+        fps={CYBER_FPS}
+        width={CYBER_WIDTH}
+        height={CYBER_HEIGHT}
+      />
+      <Composition
+        id="Cctv-Scene1"
+        component={Scene1OpeningShop}
+        durationInFrames={CCTV_S1_DURATION}
+        fps={CCTV_FPS}
+        width={CCTV_WIDTH}
+        height={CCTV_HEIGHT}
+      />
+      <Composition
+        id="Cctv-Scene2"
+        component={Scene2NightBlindSpots}
+        durationInFrames={CCTV_S2_DURATION}
+        fps={CCTV_FPS}
+        width={CCTV_WIDTH}
+        height={CCTV_HEIGHT}
+      />
+      <Composition
+        id="Cctv-Scene3"
+        component={Scene3CctvCoverage}
+        durationInFrames={CCTV_S3_DURATION}
+        fps={CCTV_FPS}
+        width={CCTV_WIDTH}
+        height={CCTV_HEIGHT}
+      />
+      <Composition
+        id="Cctv-Scene4"
+        component={Scene4SellingValue}
+        durationInFrames={CCTV_S4_DURATION}
+        fps={CCTV_FPS}
+        width={CCTV_WIDTH}
+        height={CCTV_HEIGHT}
+      />
+      <Composition
+        id="Cctv-Scene5"
+        component={Scene5ClosingCta}
+        durationInFrames={CCTV_S5_DURATION}
+        fps={CCTV_FPS}
+        width={CCTV_WIDTH}
+        height={CCTV_HEIGHT}
+      />
+      <Composition
+        id="Cctv-Full"
+        component={CctvFull}
+        durationInFrames={CCTV_FULL_DURATION}
+        fps={CCTV_FPS}
+        width={CCTV_WIDTH}
+        height={CCTV_HEIGHT}
+      />
+      <Composition
+        id="CctvKabelVsTanpaKabel-Scene1"
+        component={Scene1KabelVsTanpaKabel}
+        durationInFrames={CCTV_CMP_S1_DURATION}
+        fps={CCTV_CMP_FPS}
+        width={CCTV_CMP_WIDTH}
+        height={CCTV_CMP_HEIGHT}
+      />
+      <Composition
+        id="CctvKabelVsTanpaKabel-Scene2"
+        component={Scene2KabelVsTanpaKabel}
+        durationInFrames={CCTV_CMP_S2_DURATION}
+        fps={CCTV_CMP_FPS}
+        width={CCTV_CMP_WIDTH}
+        height={CCTV_CMP_HEIGHT}
+      />
+      <Composition
+        id="CctvKabelVsTanpaKabel-Scene3"
+        component={Scene3KabelVsTanpaKabel}
+        durationInFrames={CCTV_CMP_S3_DURATION}
+        fps={CCTV_CMP_FPS}
+        width={CCTV_CMP_WIDTH}
+        height={CCTV_CMP_HEIGHT}
+      />
+      <Composition
+        id="CctvKabelVsTanpaKabel-Scene4"
+        component={Scene4KabelVsTanpaKabel}
+        durationInFrames={CCTV_CMP_S4_DURATION}
+        fps={CCTV_CMP_FPS}
+        width={CCTV_CMP_WIDTH}
+        height={CCTV_CMP_HEIGHT}
+      />
+      <Composition
+        id="CctvKabelVsTanpaKabel-Scene5"
+        component={Scene5KabelVsTanpaKabel}
+        durationInFrames={CCTV_CMP_S5_DURATION}
+        fps={CCTV_CMP_FPS}
+        width={CCTV_CMP_WIDTH}
+        height={CCTV_CMP_HEIGHT}
       />
       {/* <MyComposition /> */}
     </>

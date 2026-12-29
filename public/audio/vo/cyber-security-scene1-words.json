@@ -1,0 +1,52 @@
+[
+  {
+    "text": "Instagram",
+    "startMs": 116,
+    "endMs": 954
+  },
+  {
+    "text": "WhatsApp",
+    "startMs": 1234,
+    "endMs": 1872
+  },
+  {
+    "text": "email",
+    "startMs": 2098,
+    "endMs": 2710
+  },
+  {
+    "text": "sampai",
+    "startMs": 2976,
+    "endMs": 3308
+  },
+  {
+    "text": "aplikasi",
+    "startMs": 3308,
+    "endMs": 3760
+  },
+  {
+    "text": "kasir",
+    "startMs": 3760,
+    "endMs": 4026
+  },
+  {
+    "text": "usahamu",
+    "startMs": 4026,
+    "endMs": 4771
+  },
+  {
+    "text": "password-nya",
+    "startMs": 5050,
+    "endMs": 5582
+  },
+  {
+    "text": "sama",
+    "startMs": 5582,
+    "endMs": 5795
+  },
+  {
+    "text": "semua",
+    "startMs": 5795,
+    "endMs": 6393
+  }
+]

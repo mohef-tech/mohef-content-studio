@@ -1,0 +1,107 @@
+[
+  {
+    "text": "Foto",
+    "startMs": 100,
+    "endMs": 425
+  },
+  {
+    "text": "dari",
+    "startMs": 425,
+    "endMs": 600
+  },
+  {
+    "text": "galeri",
+    "startMs": 600,
+    "endMs": 850
+  },
+  {
+    "text": "HP",
+    "startMs": 850,
+    "endMs": 1225
+  },
+  {
+    "text": "bisa",
+    "startMs": 1225,
+    "endMs": 1450
+  },
+  {
+    "text": "dikirim",
+    "startMs": 1450,
+    "endMs": 1775
+  },
+  {
+    "text": "ke",
+    "startMs": 1775,
+    "endMs": 1850
+  },
+  {
+    "text": "Mek",
+    "startMs": 1850,
+    "endMs": 2238
+  },
+  {
+    "text": "Berkas",
+    "startMs": 3088,
+    "endMs": 3475
+  },
+  {
+    "text": "dari",
+    "startMs": 3475,
+    "endMs": 3638
+  },
+  {
+    "text": "Mek",
+    "startMs": 3638,
+    "endMs": 3850
+  },
+  {
+    "text": "juga",
+    "startMs": 3850,
+    "endMs": 4088
+  },
+  {
+    "text": "bisa",
+    "startMs": 4088,
+    "endMs": 4300
+  },
+  {
+    "text": "balik",
+    "startMs": 4300,
+    "endMs": 4488
+  },
+  {
+    "text": "ke",
+    "startMs": 4488,
+    "endMs": 4550
+  },
+  {
+    "text": "HP",
+    "startMs": 4550,
+    "endMs": 5075
+  },
+  {
+    "text": "lewat",
+    "startMs": 5362,
+    "endMs": 5625
+  },
+  {
+    "text": "jaringan",
+    "startMs": 5625,
+    "endMs": 5962
+  },
+  {
+    "text": "lokal",
+    "startMs": 5962,
+    "endMs": 6275
+  },
+  {
+    "text": "atau",
+    "startMs": 6275,
+    "endMs": 6475
+  },
+  {
+    "text": "hotspot",
+    "startMs": 6475,
+    "endMs": 7100
+  }
+]

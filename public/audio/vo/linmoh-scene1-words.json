@@ -1,0 +1,62 @@
+[
+  {
+    "text": "Masih",
+    "startMs": 100,
+    "endMs": 425
+  },
+  {
+    "text": "kirim",
+    "startMs": 425,
+    "endMs": 625
+  },
+  {
+    "text": "foto",
+    "startMs": 625,
+    "endMs": 925
+  },
+  {
+    "text": "ke",
+    "startMs": 925,
+    "endMs": 1012
+  },
+  {
+    "text": "diri",
+    "startMs": 1012,
+    "endMs": 1188
+  },
+  {
+    "text": "sendiri",
+    "startMs": 1188,
+    "endMs": 1575
+  },
+  {
+    "text": "buat",
+    "startMs": 1575,
+    "endMs": 1762
+  },
+  {
+    "text": "pindah",
+    "startMs": 1762,
+    "endMs": 2075
+  },
+  {
+    "text": "dari",
+    "startMs": 2075,
+    "endMs": 2250
+  },
+  {
+    "text": "HP",
+    "startMs": 2250,
+    "endMs": 2488
+  },
+  {
+    "text": "ke",
+    "startMs": 2488,
+    "endMs": 2562
+  },
+  {
+    "text": "Mek",
+    "startMs": 2562,
+    "endMs": 2938
+  }
+]
