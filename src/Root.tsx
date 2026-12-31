@@ -163,51 +163,104 @@ import {
   CYBER_FPS,
   CYBER_FULL_DURATION,
   CYBER_HEIGHT,
-  CYBER_S1_DURATION,
-  CYBER_S2_DURATION,
-  CYBER_S3_DURATION,
-  CYBER_S4_DURATION,
-  CYBER_S5_DURATION,
+  // CYBER_S1_DURATION,
+  // CYBER_S2_DURATION,
+  // CYBER_S3_DURATION,
+  // CYBER_S4_DURATION,
+  // CYBER_S5_DURATION,
   CYBER_WIDTH,
   CyberSecurityFull,
-  Scene1PasswordSama,
-  Scene2AkunBocor,
-  Scene3SistemSendiri,
-  Scene4NilaiJual,
-  Scene5Cta,
+  // Scene1PasswordSama,
+  // Scene2AkunBocor,
+  // Scene3SistemSendiri,
+  // Scene4NilaiJual,
+  // Scene5Cta,
 } from "./videos/08-cyber-security";
 import {
   CCTV_FPS,
   CCTV_FULL_DURATION,
   CCTV_HEIGHT,
-  CCTV_S1_DURATION,
-  CCTV_S2_DURATION,
-  CCTV_S3_DURATION,
-  CCTV_S4_DURATION,
-  CCTV_S5_DURATION,
+  // CCTV_S1_DURATION,
+  // CCTV_S2_DURATION,
+  // CCTV_S3_DURATION,
+  // CCTV_S4_DURATION,
+  // CCTV_S5_DURATION,
   CCTV_WIDTH,
   CctvFull,
-  Scene1OpeningShop,
-  Scene2NightBlindSpots,
-  Scene3CctvCoverage,
-  Scene4SellingValue,
-  Scene5ClosingCta,
+  // Scene1OpeningShop,
+  // Scene2NightBlindSpots,
+  // Scene3CctvCoverage,
+  // Scene4SellingValue,
+  // Scene5ClosingCta,
 } from "./videos/09-cctv";
+// import {
+//   CCTV_CMP_FPS,
+//   CCTV_CMP_HEIGHT,
+//   CCTV_CMP_S1_DURATION,
+//   CCTV_CMP_S2_DURATION,
+//   CCTV_CMP_S3_DURATION,
+//   CCTV_CMP_S4_DURATION,
+//   CCTV_CMP_S5_DURATION,
+//   CCTV_CMP_WIDTH,
+//   Scene1KabelVsTanpaKabel,
+//   Scene2KabelVsTanpaKabel,
+//   Scene3KabelVsTanpaKabel,
+//   Scene4KabelVsTanpaKabel,
+//   Scene5KabelVsTanpaKabel,
+// } from "./videos/10-cctv-kabel-vs-tanpa-kabel";
 import {
-  CCTV_CMP_FPS,
-  CCTV_CMP_HEIGHT,
-  CCTV_CMP_S1_DURATION,
-  CCTV_CMP_S2_DURATION,
-  CCTV_CMP_S3_DURATION,
-  CCTV_CMP_S4_DURATION,
-  CCTV_CMP_S5_DURATION,
-  CCTV_CMP_WIDTH,
-  Scene1KabelVsTanpaKabel,
-  Scene2KabelVsTanpaKabel,
-  Scene3KabelVsTanpaKabel,
-  Scene4KabelVsTanpaKabel,
-  Scene5KabelVsTanpaKabel,
-} from "./videos/10-cctv-kabel-vs-tanpa-kabel";
+  CCTV_HILANG_FPS,
+  CCTV_HILANG_FULL_DURATION,
+  CCTV_HILANG_HEIGHT,
+  CCTV_HILANG_S1_DURATION,
+  CCTV_HILANG_S2_DURATION,
+  CCTV_HILANG_S3_DURATION,
+  CCTV_HILANG_S4_DURATION,
+  CCTV_HILANG_S5_DURATION,
+  CCTV_HILANG_WIDTH,
+  RekamanCctvHilangFull,
+  Scene1RekamanHilang,
+  Scene2RekamanHilang,
+  Scene3RekamanHilang,
+  Scene4RekamanHilang,
+  Scene5RekamanHilang,
+} from "./videos/11-cctv-rekaman-hilang";
+import {
+  RENTAL_PS_FPS,
+  RENTAL_PS_FULL_DURATION,
+  RENTAL_PS_HEIGHT,
+  RENTAL_PS_S1_DURATION,
+  RENTAL_PS_S2_DURATION,
+  RENTAL_PS_S3_DURATION,
+  RENTAL_PS_S4_DURATION,
+  RENTAL_PS_S5_DURATION,
+  RENTAL_PS_WIDTH,
+  RentalPsBookingFull,
+  Scene1RentalPsBooking,
+  Scene2RentalPsBooking,
+  Scene3RentalPsBooking,
+  Scene4RentalPsBooking,
+  Scene5RentalPsBooking,
+} from "./videos/12-rental-ps-booking";
+import {
+  JAGONELITI_FPS,
+  JAGONELITI_FULL_DURATION,
+  JAGONELITI_HEIGHT,
+  JAGONELITI_S1_DURATION,
+  JAGONELITI_S2_DURATION,
+  JAGONELITI_S3_DURATION,
+  JAGONELITI_S4_DURATION,
+  JAGONELITI_S5_DURATION,
+  JAGONELITI_S6_DURATION,
+  JAGONELITI_WIDTH,
+  JagoNelitiMendeleyFull,
+  Scene1MendeleyHook,
+  Scene2MendeleyInstall,
+  Scene3MendeleyAddEntry,
+  Scene4MendeleyCite,
+  Scene5MendeleyInsert,
+  Scene6MendeleyBibliography,
+} from "./videos/13-jagoneliti-mendeley";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -582,6 +635,7 @@ export const RemotionRoot: React.FC = () => {
         width={LINMOH_WIDTH}
         height={LINMOH_HEIGHT}
       />
+      {/*
       <Composition
         id="CyberSecurity-Scene1"
         component={Scene1PasswordSama}
@@ -622,6 +676,7 @@ export const RemotionRoot: React.FC = () => {
         width={CYBER_WIDTH}
         height={CYBER_HEIGHT}
       />
+      */}
       <Composition
         id="CyberSecurity-Full"
         component={CyberSecurityFull}
@@ -630,6 +685,7 @@ export const RemotionRoot: React.FC = () => {
         width={CYBER_WIDTH}
         height={CYBER_HEIGHT}
       />
+      {/*
       <Composition
         id="Cctv-Scene1"
         component={Scene1OpeningShop}
@@ -670,6 +726,7 @@ export const RemotionRoot: React.FC = () => {
         width={CCTV_WIDTH}
         height={CCTV_HEIGHT}
       />
+      */}
       <Composition
         id="Cctv-Full"
         component={CctvFull}
@@ -678,6 +735,7 @@ export const RemotionRoot: React.FC = () => {
         width={CCTV_WIDTH}
         height={CCTV_HEIGHT}
       />
+      {/*
       <Composition
         id="CctvKabelVsTanpaKabel-Scene1"
         component={Scene1KabelVsTanpaKabel}
@@ -717,6 +775,159 @@ export const RemotionRoot: React.FC = () => {
         fps={CCTV_CMP_FPS}
         width={CCTV_CMP_WIDTH}
         height={CCTV_CMP_HEIGHT}
+      />
+      */}
+      <Composition
+        id="CctvRekamanHilang-Scene1"
+        component={Scene1RekamanHilang}
+        durationInFrames={CCTV_HILANG_S1_DURATION}
+        fps={CCTV_HILANG_FPS}
+        width={CCTV_HILANG_WIDTH}
+        height={CCTV_HILANG_HEIGHT}
+      />
+      <Composition
+        id="CctvRekamanHilang-Scene2"
+        component={Scene2RekamanHilang}
+        durationInFrames={CCTV_HILANG_S2_DURATION}
+        fps={CCTV_HILANG_FPS}
+        width={CCTV_HILANG_WIDTH}
+        height={CCTV_HILANG_HEIGHT}
+      />
+      <Composition
+        id="CctvRekamanHilang-Scene3"
+        component={Scene3RekamanHilang}
+        durationInFrames={CCTV_HILANG_S3_DURATION}
+        fps={CCTV_HILANG_FPS}
+        width={CCTV_HILANG_WIDTH}
+        height={CCTV_HILANG_HEIGHT}
+      />
+      <Composition
+        id="CctvRekamanHilang-Scene4"
+        component={Scene4RekamanHilang}
+        durationInFrames={CCTV_HILANG_S4_DURATION}
+        fps={CCTV_HILANG_FPS}
+        width={CCTV_HILANG_WIDTH}
+        height={CCTV_HILANG_HEIGHT}
+      />
+      <Composition
+        id="CctvRekamanHilang-Scene5"
+        component={Scene5RekamanHilang}
+        durationInFrames={CCTV_HILANG_S5_DURATION}
+        fps={CCTV_HILANG_FPS}
+        width={CCTV_HILANG_WIDTH}
+        height={CCTV_HILANG_HEIGHT}
+      />
+      <Composition
+        id="CctvRekamanHilang-Full"
+        component={RekamanCctvHilangFull}
+        durationInFrames={CCTV_HILANG_FULL_DURATION}
+        fps={CCTV_HILANG_FPS}
+        width={CCTV_HILANG_WIDTH}
+        height={CCTV_HILANG_HEIGHT}
+      />
+      <Composition
+        id="RentalPsBooking-Scene1"
+        component={Scene1RentalPsBooking}
+        durationInFrames={RENTAL_PS_S1_DURATION}
+        fps={RENTAL_PS_FPS}
+        width={RENTAL_PS_WIDTH}
+        height={RENTAL_PS_HEIGHT}
+      />
+      <Composition
+        id="RentalPsBooking-Scene2"
+        component={Scene2RentalPsBooking}
+        durationInFrames={RENTAL_PS_S2_DURATION}
+        fps={RENTAL_PS_FPS}
+        width={RENTAL_PS_WIDTH}
+        height={RENTAL_PS_HEIGHT}
+      />
+      <Composition
+        id="RentalPsBooking-Scene3"
+        component={Scene3RentalPsBooking}
+        durationInFrames={RENTAL_PS_S3_DURATION}
+        fps={RENTAL_PS_FPS}
+        width={RENTAL_PS_WIDTH}
+        height={RENTAL_PS_HEIGHT}
+      />
+      <Composition
+        id="RentalPsBooking-Scene4"
+        component={Scene4RentalPsBooking}
+        durationInFrames={RENTAL_PS_S4_DURATION}
+        fps={RENTAL_PS_FPS}
+        width={RENTAL_PS_WIDTH}
+        height={RENTAL_PS_HEIGHT}
+      />
+      <Composition
+        id="RentalPsBooking-Scene5"
+        component={Scene5RentalPsBooking}
+        durationInFrames={RENTAL_PS_S5_DURATION}
+        fps={RENTAL_PS_FPS}
+        width={RENTAL_PS_WIDTH}
+        height={RENTAL_PS_HEIGHT}
+      />
+      <Composition
+        id="RentalPsBooking-Full"
+        component={RentalPsBookingFull}
+        durationInFrames={RENTAL_PS_FULL_DURATION}
+        fps={RENTAL_PS_FPS}
+        width={RENTAL_PS_WIDTH}
+        height={RENTAL_PS_HEIGHT}
+      />
+      <Composition
+        id="JagoNelitiMendeley-Scene1"
+        component={Scene1MendeleyHook}
+        durationInFrames={JAGONELITI_S1_DURATION}
+        fps={JAGONELITI_FPS}
+        width={JAGONELITI_WIDTH}
+        height={JAGONELITI_HEIGHT}
+      />
+      <Composition
+        id="JagoNelitiMendeley-Scene2"
+        component={Scene2MendeleyInstall}
+        durationInFrames={JAGONELITI_S2_DURATION}
+        fps={JAGONELITI_FPS}
+        width={JAGONELITI_WIDTH}
+        height={JAGONELITI_HEIGHT}
+      />
+      <Composition
+        id="JagoNelitiMendeley-Scene3"
+        component={Scene3MendeleyAddEntry}
+        durationInFrames={JAGONELITI_S3_DURATION}
+        fps={JAGONELITI_FPS}
+        width={JAGONELITI_WIDTH}
+        height={JAGONELITI_HEIGHT}
+      />
+      <Composition
+        id="JagoNelitiMendeley-Scene4"
+        component={Scene4MendeleyCite}
+        durationInFrames={JAGONELITI_S4_DURATION}
+        fps={JAGONELITI_FPS}
+        width={JAGONELITI_WIDTH}
+        height={JAGONELITI_HEIGHT}
+      />
+      <Composition
+        id="JagoNelitiMendeley-Scene5"
+        component={Scene5MendeleyInsert}
+        durationInFrames={JAGONELITI_S5_DURATION}
+        fps={JAGONELITI_FPS}
+        width={JAGONELITI_WIDTH}
+        height={JAGONELITI_HEIGHT}
+      />
+      <Composition
+        id="JagoNelitiMendeley-Scene6"
+        component={Scene6MendeleyBibliography}
+        durationInFrames={JAGONELITI_S6_DURATION}
+        fps={JAGONELITI_FPS}
+        width={JAGONELITI_WIDTH}
+        height={JAGONELITI_HEIGHT}
+      />
+      <Composition
+        id="JagoNelitiMendeley-Full"
+        component={JagoNelitiMendeleyFull}
+        durationInFrames={JAGONELITI_FULL_DURATION}
+        fps={JAGONELITI_FPS}
+        width={JAGONELITI_WIDTH}
+        height={JAGONELITI_HEIGHT}
       />
       {/* <MyComposition /> */}
     </>

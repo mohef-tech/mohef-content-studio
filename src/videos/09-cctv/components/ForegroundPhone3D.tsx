@@ -4,9 +4,11 @@ import { Easing, interpolate } from 'remotion';
 import { CCTV_PALETTE as P, CCTV_S1_BEATS as B } from '../timeline';
 import { makePhoneDashboardTexture, PhoneDashboardState } from '../textures';
 import {
+  computeThumbScrubState,
   computeThumbTapPress,
   DEFAULT_TAP_TARGET,
   PhoneHand3D,
+  ThumbScrubGesture,
 } from './PhoneHand3D';
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
@@ -63,8 +65,10 @@ function makeRoundedPlaneGeo(w: number, h: number, r: number): THREE.ShapeGeomet
 export interface ForegroundPhone3DProps {
   frame: number;
   screenTexture?: THREE.CanvasTexture;
+  screenMaterial?: THREE.Material;
   tapFrame?: number;
   tapTarget?: [number, number];
+  scrubGesture?: ThumbScrubGesture;
   enterRange?: [number, number];
   lowerRange?: [number, number] | null;
   enableShift?: boolean;
@@ -78,8 +82,10 @@ export interface ForegroundPhone3DProps {
 export const ForegroundPhone3D: React.FC<ForegroundPhone3DProps> = ({
   frame,
   screenTexture,
+  screenMaterial,
   tapFrame = B.thumbTap,
   tapTarget = DEFAULT_TAP_TARGET,
+  scrubGesture,
   enterRange = [0, 20],
   lowerRange = [B.phoneLowerStart, B.phoneLowerEnd],
   enableShift = true,
@@ -90,10 +96,22 @@ export const ForegroundPhone3D: React.FC<ForegroundPhone3DProps> = ({
   const bezelGeo = useMemo(() => makeRoundedPlaneGeo(0.081, 0.164, 0.0095), []);
   const screenGeo = useMemo(() => makeRoundedPlaneGeo(0.0765, 0.159, 0.0082), []);
 
-  const texApp = useMemo(() => (screenTexture ? null : makePhoneDashboardTexture({ phase: 'app' })), [screenTexture]);
-  const texAkun = useMemo(() => (screenTexture ? null : makePhoneDashboardTexture({ phase: 'akun' })), [screenTexture]);
-  const texData = useMemo(() => (screenTexture ? null : makePhoneDashboardTexture({ phase: 'data' })), [screenTexture]);
-  const texSistem = useMemo(() => (screenTexture ? null : makePhoneDashboardTexture({ phase: 'sistem' })), [screenTexture]);
+  const texApp = useMemo(
+    () => (screenTexture || screenMaterial ? null : makePhoneDashboardTexture({ phase: 'app' })),
+    [screenTexture, screenMaterial]
+  );
+  const texAkun = useMemo(
+    () => (screenTexture || screenMaterial ? null : makePhoneDashboardTexture({ phase: 'akun' })),
+    [screenTexture, screenMaterial]
+  );
+  const texData = useMemo(
+    () => (screenTexture || screenMaterial ? null : makePhoneDashboardTexture({ phase: 'data' })),
+    [screenTexture, screenMaterial]
+  );
+  const texSistem = useMemo(
+    () => (screenTexture || screenMaterial ? null : makePhoneDashboardTexture({ phase: 'sistem' })),
+    [screenTexture, screenMaterial]
+  );
 
   if (lowerRange && frame > lowerRange[1] + 4) return null;
 
@@ -142,6 +160,7 @@ export const ForegroundPhone3D: React.FC<ForegroundPhone3DProps> = ({
   const swayRotZ = Math.sin(swayFrame / 42) * 0.012 * swayWeight;
 
   const tapPress = computeThumbTapPress(frame, tapFrame);
+  const scrubVisual = computeThumbScrubState(frame, scrubGesture);
   const rippleT = interpolate(frame, [tapFrame, tapFrame + 14], [0, 1], {
     ...clamp,
     easing: Easing.out(Easing.cubic),
@@ -192,16 +211,20 @@ export const ForegroundPhone3D: React.FC<ForegroundPhone3DProps> = ({
         <meshStandardMaterial color="#090C12" roughness={0.22} metalness={0.2} />
       </mesh>
 
-      <mesh geometry={screenGeo} position={[0, 0, 0.0065]}>
-        <meshStandardMaterial
-          map={screenTex}
-          emissiveMap={screenTex}
-          emissive="#FFFFFF"
-          emissiveIntensity={0.88}
-          roughness={0.18}
-          metalness={0.06}
-        />
-      </mesh>
+      {screenMaterial ? (
+        <mesh geometry={screenGeo} position={[0, 0, 0.0065]} material={screenMaterial} />
+      ) : (
+        <mesh geometry={screenGeo} position={[0, 0, 0.0065]}>
+          <meshStandardMaterial
+            map={screenTex}
+            emissiveMap={screenTex}
+            emissive="#FFFFFF"
+            emissiveIntensity={0.88}
+            roughness={0.18}
+            metalness={0.06}
+          />
+        </mesh>
+      )}
 
       {rippleT > 0.01 && rippleT < 0.99 && (
         <mesh position={[tapTarget[0], tapTarget[1], 0.0069]}>
@@ -221,11 +244,24 @@ export const ForegroundPhone3D: React.FC<ForegroundPhone3DProps> = ({
         </mesh>
       )}
 
+      {scrubVisual.pressing && (
+        <mesh position={[scrubVisual.pos[0], scrubVisual.pos[1], 0.0069]}>
+          <ringGeometry args={[0.0038, 0.0056, 24]} />
+          <meshBasicMaterial
+            color={P.emeraldBright}
+            transparent
+            opacity={0.7}
+            depthWrite={false}
+          />
+        </mesh>
+      )}
+
       <PhoneHand3D
         frame={frame}
         tapFrame={tapFrame}
         tapTarget={tapTarget}
         idleFrameOffset={swayFrameOffset}
+        scrubGesture={scrubGesture}
       />
     </group>
   );

@@ -442,11 +442,50 @@ function buildPalmAndWristGeometry(): THREE.BufferGeometry {
   }).geometry;
 }
 
+export interface ThumbScrubGesture {
+  startFrame: number;
+  endFrame: number;
+  from: [number, number];
+  to: [number, number];
+}
+
+export interface ThumbScrubVisualState {
+  active: boolean;
+  pressing: boolean;
+  pos: [number, number];
+  progress: number;
+}
+
+export function computeThumbScrubState(
+  frame: number,
+  gesture?: ThumbScrubGesture
+): ThumbScrubVisualState {
+  if (!gesture) {
+    return { active: false, pressing: false, pos: [0, 0], progress: 0 };
+  }
+  const progress = interpolate(frame, [gesture.startFrame, gesture.endFrame], [0, 1], {
+    ...clamp,
+    easing: Easing.inOut(Easing.cubic),
+  });
+  const pressing = frame >= gesture.startFrame - 2 && frame <= gesture.endFrame + 2;
+  const active = frame >= gesture.startFrame - 10 && frame <= gesture.endFrame + 10;
+  return {
+    active,
+    pressing,
+    pos: [
+      THREE.MathUtils.lerp(gesture.from[0], gesture.to[0], progress),
+      THREE.MathUtils.lerp(gesture.from[1], gesture.to[1], progress),
+    ],
+    progress,
+  };
+}
+
 export interface PhoneHand3DProps {
   frame: number;
   tapFrame?: number;
   tapTarget?: [number, number];
   idleFrameOffset?: number;
+  scrubGesture?: ThumbScrubGesture;
 }
 
 export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
@@ -454,6 +493,7 @@ export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
   tapFrame,
   tapTarget = DEFAULT_TAP_TARGET,
   idleFrameOffset = 0,
+  scrubGesture,
 }) => {
   const skinTex = useMemo(() => makeSkinTexture(), []);
 
@@ -475,14 +515,44 @@ export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
       : 0;
   const reachOut =
     tapFrame !== undefined
-      ? interpolate(frame, [tapFrame + 7, tapFrame + 22], [1, 0], {
-          ...clamp,
-          easing: Easing.inOut(Easing.cubic),
-        })
+      ? scrubGesture
+        ? interpolate(
+            frame,
+            [scrubGesture.endFrame + 4, scrubGesture.endFrame + 18],
+            [1, 0],
+            {
+              ...clamp,
+              easing: Easing.inOut(Easing.cubic),
+            }
+          )
+        : interpolate(frame, [tapFrame + 7, tapFrame + 22], [1, 0], {
+            ...clamp,
+            easing: Easing.inOut(Easing.cubic),
+          })
       : 0;
   const reach = reachIn * reachOut;
 
-  const press = computeThumbTapPress(frame, tapFrame);
+  const tapPress = computeThumbTapPress(frame, tapFrame);
+  const scrubGlideT = scrubGesture
+    ? interpolate(frame, [(tapFrame ?? 0) + 4, scrubGesture.startFrame - 3], [0, 1], {
+        ...clamp,
+        easing: Easing.inOut(Easing.cubic),
+      })
+    : 0;
+  const scrubSlideT = scrubGesture
+    ? interpolate(frame, [scrubGesture.startFrame, scrubGesture.endFrame], [0, 1], {
+        ...clamp,
+        easing: Easing.inOut(Easing.cubic),
+      })
+    : 0;
+  const scrubPressIn = scrubGesture
+    ? interpolate(frame, [scrubGesture.startFrame - 4, scrubGesture.startFrame], [0, 1], clamp)
+    : 0;
+  const scrubPressOut = scrubGesture
+    ? interpolate(frame, [scrubGesture.endFrame, scrubGesture.endFrame + 5], [1, 0], clamp)
+    : 0;
+  const scrubPress = scrubPressIn * scrubPressOut;
+  const press = Math.max(tapPress, scrubPress * 0.85);
   const idleBreath = Math.sin((frame + idleFrameOffset) / 28) * 0.0008 * (1 - reach);
 
   const cmc = useMemo(() => new THREE.Vector3(0.059, -0.052, -0.004), []);
@@ -490,13 +560,29 @@ export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
   const thumb = useMemo(() => {
     const mcp = new THREE.Vector3(
       THREE.MathUtils.lerp(0.0545, 0.049, reach),
-      THREE.MathUtils.lerp(-0.025, -0.015, reach),
+      THREE.MathUtils.lerp(-0.025, -0.015 - scrubGlideT * 0.009, reach),
       THREE.MathUtils.lerp(0.0105, 0.012, reach)
     );
 
     const restTip = new THREE.Vector3(0.0385, 0.021 + idleBreath, 0.0148);
-    const hoverTip = new THREE.Vector3(tapTarget[0], tapTarget[1], 0.0195);
-    const tapArcLift = Math.sin(reach * Math.PI) * 0.0035 * (1 - press);
+    let hoverTip = new THREE.Vector3(tapTarget[0], tapTarget[1], 0.0195);
+    if (scrubGesture && scrubGlideT > 0.001) {
+      const scrubX = THREE.MathUtils.lerp(
+        scrubGesture.from[0],
+        scrubGesture.to[0],
+        scrubSlideT
+      );
+      const scrubY = THREE.MathUtils.lerp(
+        scrubGesture.from[1],
+        scrubGesture.to[1],
+        scrubSlideT
+      );
+      const scrubHover = new THREE.Vector3(scrubX, scrubY, 0.0175);
+      hoverTip = hoverTip.lerp(scrubHover, scrubGlideT);
+    }
+
+    const tapArcLift =
+      Math.sin(reach * Math.PI) * 0.0035 * (1 - press) * (1 - scrubGlideT * 0.6);
 
     const tip = restTip.clone().lerp(hoverTip, reach);
     tip.z += tapArcLift;
@@ -511,7 +597,16 @@ export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
     );
 
     return buildThumbMesh(cmc, mcp, ip, tip);
-  }, [cmc, idleBreath, press, reach, tapTarget]);
+  }, [
+    cmc,
+    idleBreath,
+    press,
+    reach,
+    scrubGesture,
+    scrubGlideT,
+    scrubSlideT,
+    tapTarget,
+  ]);
 
   useEffect(() => {
     return () => {

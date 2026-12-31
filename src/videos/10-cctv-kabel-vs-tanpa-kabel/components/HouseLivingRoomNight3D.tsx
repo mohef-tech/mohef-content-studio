@@ -160,6 +160,7 @@ export interface HouseLivingRoomNight3DProps {
   frame: number;
   showDefaultCctv?: boolean;
   tvTexture?: THREE.Texture;
+  enableReflector?: boolean;
   children?: React.ReactNode;
 }
 
@@ -167,6 +168,7 @@ export const HouseLivingRoomNight3D: React.FC<HouseLivingRoomNight3DProps> = ({
   frame,
   showDefaultCctv = true,
   tvTexture,
+  enableReflector = true,
   children,
 }) => {
   const floorTex = useMemo(() => makeInteriorFloorTexture(5, 7), []);
@@ -182,15 +184,17 @@ export const HouseLivingRoomNight3D: React.FC<HouseLivingRoomNight3DProps> = ({
 
   const floorReflector = useMemo(
     () =>
-      createWetFloorReflector(
-        wetRoughMap,
-        4.4,
-        6.4,
-        [0, 0.0028, -2.0],
-        0.24,
-        [5.0, 7.0]
-      ),
-    [wetRoughMap]
+      enableReflector
+        ? createWetFloorReflector(
+            wetRoughMap,
+            4.4,
+            6.4,
+            [0, 0.0028, -2.0],
+            0.24,
+            [5.0, 7.0]
+          )
+        : null,
+    [wetRoughMap, enableReflector]
   );
 
   useEffect(() => {
@@ -201,8 +205,8 @@ export const HouseLivingRoomNight3D: React.FC<HouseLivingRoomNight3DProps> = ({
       windowTex.dispose();
       rugTex.dispose();
       tvTex.dispose();
-      floorReflector.geometry.dispose();
-      floorReflector.dispose();
+      floorReflector?.geometry.dispose();
+      floorReflector?.dispose();
       wetRoughMap.dispose();
       cornerAoTex.dispose();
       polymerMaps.dispose();
@@ -292,7 +296,7 @@ export const HouseLivingRoomNight3D: React.FC<HouseLivingRoomNight3DProps> = ({
           roughnessMap={wetRoughMap}
         />
       </mesh>
-      <primitive object={floorReflector} />
+      {floorReflector && <primitive object={floorReflector} />}
 
       {/* Enclosed Ceiling + Drop Tray + Cornice Molding */}
       <mesh position={[0, ceilingY, -2.0]} rotation={[Math.PI / 2, 0, 0]} receiveShadow>

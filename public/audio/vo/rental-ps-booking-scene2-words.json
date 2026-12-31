@@ -1,0 +1,97 @@
+[
+  {
+    "text": "Booking",
+    "startMs": 700,
+    "endMs": 1152
+  },
+  {
+    "text": "online",
+    "startMs": 1152,
+    "endMs": 1498
+  },
+  {
+    "text": "masuk",
+    "startMs": 1498,
+    "endMs": 2096
+  },
+  {
+    "text": "booking",
+    "startMs": 4650,
+    "endMs": 5089
+  },
+  {
+    "text": "lewat",
+    "startMs": 5089,
+    "endMs": 5381
+  },
+  {
+    "text": "chat",
+    "startMs": 5381,
+    "endMs": 5581
+  },
+  {
+    "text": "masuk",
+    "startMs": 5581,
+    "endMs": 6179
+  },
+  {
+    "text": "yang",
+    "startMs": 8745,
+    "endMs": 8997
+  },
+  {
+    "text": "datang",
+    "startMs": 8997,
+    "endMs": 9290
+  },
+  {
+    "text": "langsung",
+    "startMs": 9290,
+    "endMs": 9649
+  },
+  {
+    "text": "juga",
+    "startMs": 9649,
+    "endMs": 9888
+  },
+  {
+    "text": "masuk",
+    "startMs": 9888,
+    "endMs": 10474
+  },
+  {
+    "text": "Semuanya",
+    "startMs": 12832,
+    "endMs": 13377
+  },
+  {
+    "text": "ketemu",
+    "startMs": 13377,
+    "endMs": 13723
+  },
+  {
+    "text": "di",
+    "startMs": 13723,
+    "endMs": 13816
+  },
+  {
+    "text": "satu",
+    "startMs": 13816,
+    "endMs": 14068
+  },
+  {
+    "text": "kalender",
+    "startMs": 14068,
+    "endMs": 14481
+  },
+  {
+    "text": "yang",
+    "startMs": 14481,
+    "endMs": 14640
+  },
+  {
+    "text": "sama",
+    "startMs": 14640,
+    "endMs": 15185
+  }
+]

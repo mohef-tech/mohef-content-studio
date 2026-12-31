@@ -1,0 +1,97 @@
+[
+  {
+    "text": "CCTV",
+    "startMs": 502,
+    "endMs": 1180
+  },
+  {
+    "text": "sudah",
+    "startMs": 1180,
+    "endMs": 1432
+  },
+  {
+    "text": "terpasang",
+    "startMs": 1432,
+    "endMs": 2177
+  },
+  {
+    "text": "kabel",
+    "startMs": 3102,
+    "endMs": 3514
+  },
+  {
+    "text": "atau",
+    "startMs": 3514,
+    "endMs": 3740
+  },
+  {
+    "text": "tanpa",
+    "startMs": 3740,
+    "endMs": 4019
+  },
+  {
+    "text": "kabel",
+    "startMs": 4019,
+    "endMs": 4352
+  },
+  {
+    "text": "sudah",
+    "startMs": 4352,
+    "endMs": 4604
+  },
+  {
+    "text": "dipilih",
+    "startMs": 4604,
+    "endMs": 5203
+  },
+  {
+    "text": "Tapi",
+    "startMs": 6302,
+    "endMs": 6661
+  },
+  {
+    "text": "pas",
+    "startMs": 6661,
+    "endMs": 6927
+  },
+  {
+    "text": "mau",
+    "startMs": 6927,
+    "endMs": 7086
+  },
+  {
+    "text": "melihat",
+    "startMs": 7086,
+    "endMs": 7419
+  },
+  {
+    "text": "kejadian",
+    "startMs": 7419,
+    "endMs": 7897
+  },
+  {
+    "text": "semalam",
+    "startMs": 7897,
+    "endMs": 8549
+  },
+  {
+    "text": "rekamannya",
+    "startMs": 9700,
+    "endMs": 10352
+  },
+  {
+    "text": "kok",
+    "startMs": 10352,
+    "endMs": 10538
+  },
+  {
+    "text": "tidak",
+    "startMs": 10538,
+    "endMs": 10737
+  },
+  {
+    "text": "ada",
+    "startMs": 10737,
+    "endMs": 11229
+  }
+]

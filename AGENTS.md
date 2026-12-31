@@ -44,6 +44,27 @@ Pemakaian hanya bila pekerjaannya memang membutuhkannya:
 
 Urutan aturan: perintah pemilik proyek dan AGENTS.md ini mengalahkan saran umum skill. Skill tidak mengubah aturan terkunci proyek, termasuk pemakaian ulang komponen motion-craft lewat props tanpa mengubah isi foldernya, standar VO dan subtitle, standar render, aturan eksekusi agent, serta standar konten dan end card Mohef Tech. Bila skill yang disebut tidak ditemukan di `.agents/skills`, laporkan apa adanya dan jangan memasang, memperbarui, atau menghapus skill tanpa perintah.
 
+## Standar Kualitas 3D dan Produksi Terbaru
+
+Delapan poin kualitas 3D ini terikat di semua konten, takarannya sama persis video CCTV kabel vs tanpa kabel yang sudah disetujui, tidak boleh turun kelas. Terapkan yang menaikkan kualitas scene itu, yang tidak perlu boleh tidak dipakai, jangan korbankan keterbacaan teks dan subtitle:
+
+- detailed geometry: bentuk benda detail dan proporsional, bukan balok kasar
+- PBR materials: material roughness/metalness dan tekstur nyata, marmer jadi marmer, logam jadi logam
+- global illumination: environment lighting dan ambient occlusion lembut, cahaya memantul alami antar permukaan
+- wet reflections secukupnya: lantai reflektif, terutama scene malam dan jalan depan toko
+- volumetric light halus: kerucut cahaya tembus pandang untuk lampu, sinar matahari, dan kerucut pandang CCTV
+- depth of field sangat halus: blur fokus kamera tipis, teks dan subtitle tetap terbaca
+- emissive + bloom lembut: lampu, layar, dan indikator berpendar, tidak beleber
+- color grading: tone mapping sinematik konsisten palet Mohef Tech di semua scene
+
+Keputusan produksi yang berlaku:
+
+- Durasi konten boleh lebih dari 60 detik, maksimal 1 menit 30 detik.
+- VO mengikuti visual termasuk jedanya. Tiap shoot angle diberi jeda sekitar 1 detik bila ada yang harus dilihat dulu, VO diberi jeda napas antar frasa mengikuti perpindahan visual, jangan gupuh.
+- Tangan POV menggenggam HP boleh tampil selama terlihat alami, jari bersegmen melingkungi HP dan ibu jari mengklik saat aksi. Tangan animasi lain hanya muncul saat aksi tap/klik/scan, lalu hilang, tidak ada jari diam mengambang di depan layar.
+- Revisi scene hanya bagian yang disebut yang dibuat ulang. Bagian yang sudah disetujui, VO, dan subtitle tidak disentuh.
+- Urutan shoot di dalam scene dimulai dari tempat atau subjek akhir scene sebelumnya supaya sambungan antar-scene mulus. Transisi antar-scene wajib sesuai, nyambung, dan smooth, sambungannya disebut satu-satu di prompt penyatuan.
+
 ### STANDAR VO & SUBTITLE
 1. VO edge-tts `id-ID-ArdiNeural`, rate -6%, dibuat per scene.
 2. Durasi scene = durasi VO + 0,9 detik.

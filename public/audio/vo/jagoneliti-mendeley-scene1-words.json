@@ -1,0 +1,87 @@
+[
+  {
+    "text": "Sitasi",
+    "startMs": 100,
+    "endMs": 650
+  },
+  {
+    "text": "manual",
+    "startMs": 650,
+    "endMs": 1220
+  },
+  {
+    "text": "Satu",
+    "startMs": 1880,
+    "endMs": 2300
+  },
+  {
+    "text": "hilang",
+    "startMs": 2300,
+    "endMs": 2580
+  },
+  {
+    "text": "saja",
+    "startMs": 2580,
+    "endMs": 3070
+  },
+  {
+    "text": "langsung",
+    "startMs": 3350,
+    "endMs": 3820
+  },
+  {
+    "text": "ditandai",
+    "startMs": 3820,
+    "endMs": 4320
+  },
+  {
+    "text": "penguji",
+    "startMs": 4320,
+    "endMs": 4960
+  },
+  {
+    "text": "Kita",
+    "startMs": 5630,
+    "endMs": 5910
+  },
+  {
+    "text": "pasang",
+    "startMs": 5910,
+    "endMs": 6210
+  },
+  {
+    "text": "mendeli",
+    "startMs": 6210,
+    "endMs": 6690
+  },
+  {
+    "text": "biar",
+    "startMs": 6990,
+    "endMs": 7230
+  },
+  {
+    "text": "sitasi",
+    "startMs": 7230,
+    "endMs": 7690
+  },
+  {
+    "text": "dan",
+    "startMs": 7690,
+    "endMs": 7850
+  },
+  {
+    "text": "daftar",
+    "startMs": 7850,
+    "endMs": 8170
+  },
+  {
+    "text": "pustakamu",
+    "startMs": 8170,
+    "endMs": 8790
+  },
+  {
+    "text": "otomatis",
+    "startMs": 8790,
+    "endMs": 9680
+  }
+]
