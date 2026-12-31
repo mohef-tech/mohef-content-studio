@@ -140,59 +140,59 @@ import { Composition } from "remotion";
 //   WEB_IGWA_FULL_WIDTH,
 //   WebsiteVsIgWaFull,
 // } from "./videos/06-website-vs-igwa/WebsiteVsIgWaFull";
-import {
-  LINMOH_FULL_DURATION,
-  LINMOH_FULL_FPS,
-  LINMOH_FULL_HEIGHT,
-  LINMOH_FULL_WIDTH,
-  LinMohFull,
-} from "./videos/07-linmoh/LinMohFull";
-import { Scene1Hook } from "./videos/07-linmoh/Scene1Hook";
-import { Scene2Repetition } from "./videos/07-linmoh/Scene2Repetition";
-import { Scene3Pairing } from "./videos/07-linmoh/Scene3Pairing";
-import { Scene4Transfer } from "./videos/07-linmoh/Scene4Transfer";
-import { Scene5Clipboard } from "./videos/07-linmoh/Scene5Clipboard";
-import { Scene6EndCard } from "./videos/07-linmoh/Scene6EndCard";
-import {
-  LINMOH_DURATIONS,
-  LINMOH_FPS,
-  LINMOH_HEIGHT,
-  LINMOH_WIDTH,
-} from "./videos/07-linmoh/timeline";
-import {
-  CYBER_FPS,
-  CYBER_FULL_DURATION,
-  CYBER_HEIGHT,
-  // CYBER_S1_DURATION,
-  // CYBER_S2_DURATION,
-  // CYBER_S3_DURATION,
-  // CYBER_S4_DURATION,
-  // CYBER_S5_DURATION,
-  CYBER_WIDTH,
-  CyberSecurityFull,
-  // Scene1PasswordSama,
-  // Scene2AkunBocor,
-  // Scene3SistemSendiri,
-  // Scene4NilaiJual,
-  // Scene5Cta,
-} from "./videos/08-cyber-security";
-import {
-  CCTV_FPS,
-  CCTV_FULL_DURATION,
-  CCTV_HEIGHT,
-  // CCTV_S1_DURATION,
-  // CCTV_S2_DURATION,
-  // CCTV_S3_DURATION,
-  // CCTV_S4_DURATION,
-  // CCTV_S5_DURATION,
-  CCTV_WIDTH,
-  CctvFull,
-  // Scene1OpeningShop,
-  // Scene2NightBlindSpots,
-  // Scene3CctvCoverage,
-  // Scene4SellingValue,
-  // Scene5ClosingCta,
-} from "./videos/09-cctv";
+// import {
+//   LINMOH_FULL_DURATION,
+//   LINMOH_FULL_FPS,
+//   LINMOH_FULL_HEIGHT,
+//   LINMOH_FULL_WIDTH,
+//   LinMohFull,
+// } from "./videos/07-linmoh/LinMohFull";
+// import { Scene1Hook } from "./videos/07-linmoh/Scene1Hook";
+// import { Scene2Repetition } from "./videos/07-linmoh/Scene2Repetition";
+// import { Scene3Pairing } from "./videos/07-linmoh/Scene3Pairing";
+// import { Scene4Transfer } from "./videos/07-linmoh/Scene4Transfer";
+// import { Scene5Clipboard } from "./videos/07-linmoh/Scene5Clipboard";
+// import { Scene6EndCard } from "./videos/07-linmoh/Scene6EndCard";
+// import {
+//   LINMOH_DURATIONS,
+//   LINMOH_FPS,
+//   LINMOH_HEIGHT,
+//   LINMOH_WIDTH,
+// } from "./videos/07-linmoh/timeline";
+// import {
+//   CYBER_FPS,
+//   CYBER_FULL_DURATION,
+//   CYBER_HEIGHT,
+//   // CYBER_S1_DURATION,
+//   // CYBER_S2_DURATION,
+//   // CYBER_S3_DURATION,
+//   // CYBER_S4_DURATION,
+//   // CYBER_S5_DURATION,
+//   CYBER_WIDTH,
+//   CyberSecurityFull,
+//   // Scene1PasswordSama,
+//   // Scene2AkunBocor,
+//   // Scene3SistemSendiri,
+//   // Scene4NilaiJual,
+//   // Scene5Cta,
+// } from "./videos/08-cyber-security";
+// import {
+//   CCTV_FPS,
+//   CCTV_FULL_DURATION,
+//   CCTV_HEIGHT,
+//   // CCTV_S1_DURATION,
+//   // CCTV_S2_DURATION,
+//   // CCTV_S3_DURATION,
+//   // CCTV_S4_DURATION,
+//   // CCTV_S5_DURATION,
+//   CCTV_WIDTH,
+//   CctvFull,
+//   // Scene1OpeningShop,
+//   // Scene2NightBlindSpots,
+//   // Scene3CctvCoverage,
+//   // Scene4SellingValue,
+//   // Scene5ClosingCta,
+// } from "./videos/09-cctv";
 // import {
 //   CCTV_CMP_FPS,
 //   CCTV_CMP_HEIGHT,
@@ -208,59 +208,76 @@ import {
 //   Scene4KabelVsTanpaKabel,
 //   Scene5KabelVsTanpaKabel,
 // } from "./videos/10-cctv-kabel-vs-tanpa-kabel";
+// import {
+//   CCTV_HILANG_FPS,
+//   CCTV_HILANG_FULL_DURATION,
+//   CCTV_HILANG_HEIGHT,
+//   CCTV_HILANG_S1_DURATION,
+//   CCTV_HILANG_S2_DURATION,
+//   CCTV_HILANG_S3_DURATION,
+//   CCTV_HILANG_S4_DURATION,
+//   CCTV_HILANG_S5_DURATION,
+//   CCTV_HILANG_WIDTH,
+//   RekamanCctvHilangFull,
+//   Scene1RekamanHilang,
+//   Scene2RekamanHilang,
+//   Scene3RekamanHilang,
+//   Scene4RekamanHilang,
+//   Scene5RekamanHilang,
+// } from "./videos/11-cctv-rekaman-hilang";
+// import {
+//   RENTAL_PS_FPS,
+//   RENTAL_PS_FULL_DURATION,
+//   RENTAL_PS_HEIGHT,
+//   RENTAL_PS_S1_DURATION,
+//   RENTAL_PS_S2_DURATION,
+//   RENTAL_PS_S3_DURATION,
+//   RENTAL_PS_S4_DURATION,
+//   RENTAL_PS_S5_DURATION,
+//   RENTAL_PS_WIDTH,
+//   RentalPsBookingFull,
+//   Scene1RentalPsBooking,
+//   Scene2RentalPsBooking,
+//   Scene3RentalPsBooking,
+//   Scene4RentalPsBooking,
+//   Scene5RentalPsBooking,
+// } from "./videos/12-rental-ps-booking";
+// import {
+//   JAGONELITI_FPS,
+//   JAGONELITI_FULL_DURATION,
+//   JAGONELITI_HEIGHT,
+//   JAGONELITI_S1_DURATION,
+//   JAGONELITI_S2_DURATION,
+//   JAGONELITI_S3_DURATION,
+//   JAGONELITI_S4_DURATION,
+//   JAGONELITI_S5_DURATION,
+//   JAGONELITI_S6_DURATION,
+//   JAGONELITI_WIDTH,
+//   JagoNelitiMendeleyFull,
+//   Scene1MendeleyHook,
+//   Scene2MendeleyInstall,
+//   Scene3MendeleyAddEntry,
+//   Scene4MendeleyCite,
+//   Scene5MendeleyInsert,
+//   Scene6MendeleyBibliography,
+// } from "./videos/13-jagoneliti-mendeley";
 import {
-  CCTV_HILANG_FPS,
-  CCTV_HILANG_FULL_DURATION,
-  CCTV_HILANG_HEIGHT,
-  CCTV_HILANG_S1_DURATION,
-  CCTV_HILANG_S2_DURATION,
-  CCTV_HILANG_S3_DURATION,
-  CCTV_HILANG_S4_DURATION,
-  CCTV_HILANG_S5_DURATION,
-  CCTV_HILANG_WIDTH,
-  RekamanCctvHilangFull,
-  Scene1RekamanHilang,
-  Scene2RekamanHilang,
-  Scene3RekamanHilang,
-  Scene4RekamanHilang,
-  Scene5RekamanHilang,
-} from "./videos/11-cctv-rekaman-hilang";
-import {
-  RENTAL_PS_FPS,
-  RENTAL_PS_FULL_DURATION,
-  RENTAL_PS_HEIGHT,
-  RENTAL_PS_S1_DURATION,
-  RENTAL_PS_S2_DURATION,
-  RENTAL_PS_S3_DURATION,
-  RENTAL_PS_S4_DURATION,
-  RENTAL_PS_S5_DURATION,
-  RENTAL_PS_WIDTH,
-  RentalPsBookingFull,
-  Scene1RentalPsBooking,
-  Scene2RentalPsBooking,
-  Scene3RentalPsBooking,
-  Scene4RentalPsBooking,
-  Scene5RentalPsBooking,
-} from "./videos/12-rental-ps-booking";
-import {
-  JAGONELITI_FPS,
-  JAGONELITI_FULL_DURATION,
-  JAGONELITI_HEIGHT,
-  JAGONELITI_S1_DURATION,
-  JAGONELITI_S2_DURATION,
-  JAGONELITI_S3_DURATION,
-  JAGONELITI_S4_DURATION,
-  JAGONELITI_S5_DURATION,
-  JAGONELITI_S6_DURATION,
-  JAGONELITI_WIDTH,
-  JagoNelitiMendeleyFull,
-  Scene1MendeleyHook,
-  Scene2MendeleyInstall,
-  Scene3MendeleyAddEntry,
-  Scene4MendeleyCite,
-  Scene5MendeleyInsert,
-  Scene6MendeleyBibliography,
-} from "./videos/13-jagoneliti-mendeley";
+  JadwalSholatMasjidFull,
+  MASJID_FPS,
+  MASJID_FULL_DURATION,
+  MASJID_HEIGHT,
+  MASJID_S1_DURATION,
+  MASJID_S2_DURATION,
+  MASJID_S3_DURATION,
+  MASJID_S4_DURATION,
+  MASJID_S5_DURATION,
+  MASJID_WIDTH,
+  Scene1JadwalSholatMasjid,
+  Scene2JadwalSholatMasjid,
+  Scene3JadwalSholatMasjid,
+  Scene4JadwalSholatMasjid,
+  Scene5JadwalSholatMasjid,
+} from "./videos/14-jadwal-sholat-masjid";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -579,6 +596,7 @@ export const RemotionRoot: React.FC = () => {
         height={WEB_IGWA_FULL_HEIGHT}
       />
       */}
+      {/*
       <Composition
         id="LinMoh-Full"
         component={LinMohFull}
@@ -635,6 +653,7 @@ export const RemotionRoot: React.FC = () => {
         width={LINMOH_WIDTH}
         height={LINMOH_HEIGHT}
       />
+      */}
       {/*
       <Composition
         id="CyberSecurity-Scene1"
@@ -677,6 +696,7 @@ export const RemotionRoot: React.FC = () => {
         height={CYBER_HEIGHT}
       />
       */}
+      {/*
       <Composition
         id="CyberSecurity-Full"
         component={CyberSecurityFull}
@@ -685,6 +705,7 @@ export const RemotionRoot: React.FC = () => {
         width={CYBER_WIDTH}
         height={CYBER_HEIGHT}
       />
+      */}
       {/*
       <Composition
         id="Cctv-Scene1"
@@ -727,6 +748,7 @@ export const RemotionRoot: React.FC = () => {
         height={CCTV_HEIGHT}
       />
       */}
+      {/*
       <Composition
         id="Cctv-Full"
         component={CctvFull}
@@ -735,6 +757,7 @@ export const RemotionRoot: React.FC = () => {
         width={CCTV_WIDTH}
         height={CCTV_HEIGHT}
       />
+      */}
       {/*
       <Composition
         id="CctvKabelVsTanpaKabel-Scene1"
@@ -777,6 +800,7 @@ export const RemotionRoot: React.FC = () => {
         height={CCTV_CMP_HEIGHT}
       />
       */}
+      {/*
       <Composition
         id="CctvRekamanHilang-Scene1"
         component={Scene1RekamanHilang}
@@ -928,6 +952,55 @@ export const RemotionRoot: React.FC = () => {
         fps={JAGONELITI_FPS}
         width={JAGONELITI_WIDTH}
         height={JAGONELITI_HEIGHT}
+      />
+      */}
+      <Composition
+        id="JadwalSholatMasjid-Scene1"
+        component={Scene1JadwalSholatMasjid}
+        durationInFrames={MASJID_S1_DURATION}
+        fps={MASJID_FPS}
+        width={MASJID_WIDTH}
+        height={MASJID_HEIGHT}
+      />
+      <Composition
+        id="JadwalSholatMasjid-Scene2"
+        component={Scene2JadwalSholatMasjid}
+        durationInFrames={MASJID_S2_DURATION}
+        fps={MASJID_FPS}
+        width={MASJID_WIDTH}
+        height={MASJID_HEIGHT}
+      />
+      <Composition
+        id="JadwalSholatMasjid-Scene3"
+        component={Scene3JadwalSholatMasjid}
+        durationInFrames={MASJID_S3_DURATION}
+        fps={MASJID_FPS}
+        width={MASJID_WIDTH}
+        height={MASJID_HEIGHT}
+      />
+      <Composition
+        id="JadwalSholatMasjid-Scene4"
+        component={Scene4JadwalSholatMasjid}
+        durationInFrames={MASJID_S4_DURATION}
+        fps={MASJID_FPS}
+        width={MASJID_WIDTH}
+        height={MASJID_HEIGHT}
+      />
+      <Composition
+        id="JadwalSholatMasjid-Scene5"
+        component={Scene5JadwalSholatMasjid}
+        durationInFrames={MASJID_S5_DURATION}
+        fps={MASJID_FPS}
+        width={MASJID_WIDTH}
+        height={MASJID_HEIGHT}
+      />
+      <Composition
+        id="JadwalSholatMasjid-Full"
+        component={JadwalSholatMasjidFull}
+        durationInFrames={MASJID_FULL_DURATION}
+        fps={MASJID_FPS}
+        width={MASJID_WIDTH}
+        height={MASJID_HEIGHT}
       />
       {/* <MyComposition /> */}
     </>

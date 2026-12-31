@@ -13,7 +13,7 @@ import {
 
 const clamp = { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' } as const;
 
-function makeRoundedBodyGeo(w: number, h: number, d: number, r: number): THREE.ExtrudeGeometry {
+export function makeRoundedBodyGeo(w: number, h: number, d: number, r: number): THREE.ExtrudeGeometry {
   const hw = w / 2;
   const hh = h / 2;
   const s = new THREE.Shape();
@@ -38,7 +38,7 @@ function makeRoundedBodyGeo(w: number, h: number, d: number, r: number): THREE.E
   return g;
 }
 
-function makeRoundedPlaneGeo(w: number, h: number, r: number): THREE.ShapeGeometry {
+export function makeRoundedPlaneGeo(w: number, h: number, r: number): THREE.ShapeGeometry {
   const hw = w / 2;
   const hh = h / 2;
   const s = new THREE.Shape();

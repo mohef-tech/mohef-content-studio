@@ -486,6 +486,8 @@ export interface PhoneHand3DProps {
   tapTarget?: [number, number];
   idleFrameOffset?: number;
   scrubGesture?: ThumbScrubGesture;
+  restThumbTip?: [number, number, number];
+  sleeveColor?: string;
 }
 
 export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
@@ -494,6 +496,8 @@ export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
   tapTarget = DEFAULT_TAP_TARGET,
   idleFrameOffset = 0,
   scrubGesture,
+  restThumbTip = [0.0385, 0.021, 0.0148],
+  sleeveColor = P.navy,
 }) => {
   const skinTex = useMemo(() => makeSkinTexture(), []);
 
@@ -564,7 +568,11 @@ export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
       THREE.MathUtils.lerp(0.0105, 0.012, reach)
     );
 
-    const restTip = new THREE.Vector3(0.0385, 0.021 + idleBreath, 0.0148);
+    const restTip = new THREE.Vector3(
+      restThumbTip[0],
+      restThumbTip[1] + idleBreath,
+      restThumbTip[2]
+    );
     let hoverTip = new THREE.Vector3(tapTarget[0], tapTarget[1], 0.0195);
     if (scrubGesture && scrubGlideT > 0.001) {
       const scrubX = THREE.MathUtils.lerp(
@@ -602,6 +610,7 @@ export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
     idleBreath,
     press,
     reach,
+    restThumbTip,
     scrubGesture,
     scrubGlideT,
     scrubSlideT,
@@ -647,7 +656,7 @@ export const PhoneHand3D: React.FC<PhoneHand3DProps> = ({
 
       <mesh position={[0.064, -0.178, -0.035]} rotation={[0.16, 0, -0.14]} castShadow receiveShadow>
         <cylinderGeometry args={[0.031, 0.035, 0.095, 22]} />
-        <meshStandardMaterial color={P.navy} roughness={0.78} metalness={0.06} />
+        <meshStandardMaterial color={sleeveColor} roughness={0.78} metalness={0.06} />
       </mesh>
 
       {staticParts.fingers.map((f, idx) => (
